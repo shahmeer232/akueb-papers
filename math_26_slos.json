@@ -1,0 +1,2288 @@
+[
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.1",
+    "slo_description": "describe the complex number z, represented by an expression of the form z = a + ib into the form (a, b) and vice versa, where a and b are real numbers and i = √(-1);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.2",
+    "slo_description": "describe complex plane and the representation of a complex number on a complex plane;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.3",
+    "slo_description": "identify a as real part and b as imaginary part of z = a + ib;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.4",
+    "slo_description": "apply the condition of equality of complex numbers to solve problems;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.5",
+    "slo_description": "apply fundamental operations such as addition, subtraction, multiplication and division on complex numbers;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.6",
+    "slo_description": "state z̄ = a - ib, the complex conjugate of z = a + ib;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.1.7",
+    "slo_description": "calculate |z| = √(a² + b²), the absolute value or modulus of a complex number z = a + ib;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.2.1",
+    "slo_description": "define triangular inequality of a complex number;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.3.1",
+    "slo_description": "factorise quadratic and cubic polynomials of the form: a. z² + a² = (z + ia)(z - ia), [a ∈ R, and a ≠ 0], b. z³ - 3z² + z + 5 = (z + 1)(z - 2 - i)(z - 2 + i);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.3.2",
+    "slo_description": "solve simultaneous linear equations with complex coefficients such as, 5x - (3 + i)y = 7 - i, and (2 - i)x + 2iy = -1 + i;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.3.3",
+    "slo_description": "solve quadratic equations of the form pz² + qz + r = 0 by completing square, where p, q and r are real numbers with p ≠ 0 and z is a complex number;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.1",
+    "slo_description": "define the polar coordinate system;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.2",
+    "slo_description": "describe the polar representation of a complex number;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.3",
+    "slo_description": "convert complex numbers in polar representation and vice versa;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.4",
+    "slo_description": "describe De-Moivre's theorem;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.5",
+    "slo_description": "describe the following properties: a. z₁·z₂ = r₁r₂{cos(θ + φ) + i sin(θ + φ)}, b. z₁/z₂ = (r₁/r₂){cos(θ - φ) + i sin(θ - φ)};"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.4.6",
+    "slo_description": "solve problems of multiplication and division of a complex number in polar form;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Complex Numbers",
+    "slo_code": "1.5.1",
+    "slo_description": "apply the concepts of complex numbers to the real world problems."
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.1.1",
+    "slo_description": "apply matrix operations such as addition, subtraction and multiplication of matrices with real and complex entries;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.1.2",
+    "slo_description": "describe the following terms: a. upper triangular matrix, b. lower triangular matrix, c. transpose of a matrix, d. symmetric and skew-symmetric matrices, e. hermitian and skew-hermitian matrices, f. involutory matrix, g. nilpotent matrix, h. idempotent matrix, i. periodic matrix, j. orthogonal matrix;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.1",
+    "slo_description": "explain the properties of determinants;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.2",
+    "slo_description": "find the determinant of a square matrix;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.3",
+    "slo_description": "find the minor and cofactor of elements of a square matrix;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.4",
+    "slo_description": "find the adjoint of a square matrix;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.5",
+    "slo_description": "solve problems related to singular and non-singular matrices;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.6",
+    "slo_description": "evaluate the determinant without expansion (using properties of determinants);"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.7",
+    "slo_description": "define: a. elementary row operations, b. echelon and reduced echelon forms;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.8",
+    "slo_description": "find the inverse of a matrix using row operation;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.2.9",
+    "slo_description": "find the rank of a matrix using row operation;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.1",
+    "slo_description": "explain homogeneous and non-homogeneous linear equations in two and three unknowns;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.2",
+    "slo_description": "explain solution of system of linear equations as: a. consistent and inconsistent, b. trivial and non-trivial;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.3",
+    "slo_description": "solve a system of three non-homogeneous linear equations using: a. matrix inversion method i.e., X = A⁻¹B, b. Cramer's rule;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.4",
+    "slo_description": "solve a system of three linear equations in three unknowns using Gauss elimination method (echelon form); (Note: For consistent unique solution only.)"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.5",
+    "slo_description": "solve a system of three linear equations in three unknowns using Gauss Jordan method (reduced echelon form); (Note: For consistent unique solution only.)"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Matrices and Determinants",
+    "slo_code": "2.3.6",
+    "slo_description": "apply the concepts of matrices to the following real world problems: a. graphic design, b. data encryption, c. seismic analysis, d. cryptography, e. transformation of geometric shapes, f. social network analysis."
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.1.1",
+    "slo_description": "describe a sequence (progression);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.1.2",
+    "slo_description": "find the general term when a sequence is given;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.1.3",
+    "slo_description": "find a particular term of a sequence using the general term;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.2.1",
+    "slo_description": "describe an arithmetic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.2.2",
+    "slo_description": "derive the formula of nth or general term of an arithmetic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.2.3",
+    "slo_description": "solve problems involving arithmetic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.3.1",
+    "slo_description": "find the arithmetic mean between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.3.2",
+    "slo_description": "find 'n' arithmetic means between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.4.1",
+    "slo_description": "describe an arithmetic series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.4.2",
+    "slo_description": "derive the formula of sum of an arithmetic series up to n terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.4.3",
+    "slo_description": "solve problems involving arithmetic series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.5.1",
+    "slo_description": "describe a geometric sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.5.2",
+    "slo_description": "derive the formula of nth or general term of a geometric sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.5.3",
+    "slo_description": "solve problems involving geometric sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.6.1",
+    "slo_description": "find the geometric mean between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.6.2",
+    "slo_description": "find 'n' geometric means between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.7.1",
+    "slo_description": "describe a geometric series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.7.2",
+    "slo_description": "find the sum to 'n' terms of a geometric series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.7.3",
+    "slo_description": "find the sum of an infinite geometric series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.7.4",
+    "slo_description": "convert the recurring decimal into an equivalent common fraction;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.7.5",
+    "slo_description": "solve problems involving geometric series;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.8.1",
+    "slo_description": "describe the harmonic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.8.2",
+    "slo_description": "find the nth term of harmonic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.8.3",
+    "slo_description": "solve problems involving harmonic sequence;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.9.1",
+    "slo_description": "find the harmonic mean between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.9.2",
+    "slo_description": "find 'n' harmonic means between two terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.9.3",
+    "slo_description": "find the relationship among arithmetic, geometric and harmonic means;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.9.4",
+    "slo_description": "solve problems by analysing harmonic sequences up to n terms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.10.1",
+    "slo_description": "explain the leasing of motor vehicles, down payment, motor vehicle insurance, processing charges, repayment in monthly instalments as the applications of sequences;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Sequence and Series",
+    "slo_code": "3.10.2",
+    "slo_description": "apply the concepts from sequence and series to the real world problems involving calculating simple interest on loan, investment, depreciation, investment planning on compound interest and leasing of motor vehicle under different conditions."
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Miscellaneous Series",
+    "slo_code": "4.1.1",
+    "slo_description": "identify the sigma notation (∑) to express the sum of values of a variable concisely;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Miscellaneous Series",
+    "slo_code": "4.1.2",
+    "slo_description": "find the sum of the: a. first n natural numbers ∑n, b. squares of the first n natural numbers ∑n², c. cubes of the first n natural numbers ∑n³;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Miscellaneous Series",
+    "slo_code": "4.1.3",
+    "slo_description": "solve problems involving ∑n, ∑n² and ∑n³."
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.1.1",
+    "slo_description": "explain the concept of factorial and the fact that 0! = 1;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.1",
+    "slo_description": "apply the fundamental principle of counting in different situations;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.2",
+    "slo_description": "construct tree diagram using the fundamental principle of counting;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.3",
+    "slo_description": "explain the meaning of permutation (ⁿPᵣ) of 'n' different objects taken 'r' at a time;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.4",
+    "slo_description": "solve problems involving permutation;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.5",
+    "slo_description": "find the arrangement of different objects around a circle;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.6",
+    "slo_description": "explain the meaning of combination (ⁿCᵣ) of 'n' different objects taken r at a time;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.7",
+    "slo_description": "solve problems involving combination;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.2.8",
+    "slo_description": "verify the following for any positive integers 'n' and 'r', where n > r: a. C(n, n) = C(n, 0) = 1, b. C(n, r) = C(n, n - r), C(n, 1) = C(n, n - 1) = n, c. C(n, r) + C(n, r - 1) = C(n + 1, r);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Permutation and Combination",
+    "slo_code": "5.3.1",
+    "slo_description": "apply the concepts of permutation and combination to the real world problems."
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.1.1",
+    "slo_description": "describe the principle of mathematical induction as a mathematical argument;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.1.2",
+    "slo_description": "identify the base case (induction hypothesis and precise conclusion);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.1.3",
+    "slo_description": "prove statements, identities, divisibility of numbers and summation formulae by the principle of mathematical induction;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.1.4",
+    "slo_description": "draw conclusions based on the SLO 6.1.2;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.1",
+    "slo_description": "expand (x + y)ⁿ using Pascal's triangle for positive integral values where n ≤ 5;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.2",
+    "slo_description": "derive binomial theorem for positive integral index;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.3",
+    "slo_description": "find the general term while expanding (x + y)ⁿ using binomial theorem, where (x + y) is a binomial expression;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.4",
+    "slo_description": "find the remainder when a number raised to a large exponent is divided by another number using binomial theorem;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.5",
+    "slo_description": "find the specified term in the expansion of (x + y)ⁿ;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.6",
+    "slo_description": "determine the last digit of a number using binomial theorem, to test its divisibility by another number;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.2.7",
+    "slo_description": "apply the concepts of binomial theorem to the real world problems;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.3.1",
+    "slo_description": "expand (1 + x)ⁿ in ascending powers of x, where n is a rational number (except a natural number) and |x| < 1;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.3.2",
+    "slo_description": "explain the convergence of (1 + x)ⁿ for |x| < 1, where n is a rational number (except a natural number);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.3.3",
+    "slo_description": "determine the approximate values of binomial expansions with fraction indices;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Mathematical Induction and Binomial Theorem",
+    "slo_code": "6.3.4",
+    "slo_description": "simplify the product and ratio of binomial expressions."
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.1.1",
+    "slo_description": "explain the remainder theorem;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.1.2",
+    "slo_description": "solve by dividing a polynomial (up to degree 4) by linear and quadratic polynomials and identify the quotient and remainder;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.1.3",
+    "slo_description": "solve problems involving remainder theorem;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.2.1",
+    "slo_description": "explain the factor theorem;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.2.2",
+    "slo_description": "identify the quotient and factor;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.2.3",
+    "slo_description": "solve problems related to factor theorem;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.2.4",
+    "slo_description": "solve by dividing a cubic polynomial by linear and quadratic polynomials;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Factor and Remainder Theorems",
+    "slo_code": "7.3.1",
+    "slo_description": "apply the concepts of remainder and factor theorem to the real world problems such as polynomial regression, signal processing, and coding theory."
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.1.1",
+    "slo_description": "define the following fundamental trigonometric identities: a. sin²θ + cos²θ = 1, b. 1 + tan²θ = sec²θ, c. 1 + cot²θ = cosec²θ;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.1.2",
+    "slo_description": "explain the fundamental law of trigonometry using distance formula, [cos(α - β) = cos α cos β + sin α sin β];"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.1.3",
+    "slo_description": "explain the following laws using the fundamental law of trigonometry: a. cos(α + β) = cos α cos β - sin α sin β, b. sin(α ± β) = sin α cos β ± cos α sin β, c. tan(α ± β) = (tan α ± tan β)/(1 ∓ tan α tan β);"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.1.4",
+    "slo_description": "solve problems related to a fundamental law of trigonometry and its deductions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.2.1",
+    "slo_description": "define allied angles;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.2.2",
+    "slo_description": "derive trigonometric ratios of allied angles using a fundamental law and its deductions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.2.3",
+    "slo_description": "convert a sin θ ± b cos θ in the form r sin(θ ± φ), where a = r cos φ and b = r sin φ;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.3.1",
+    "slo_description": "derive double angle, half angle and triple angle identities from a fundamental law of trigonometry and its deductions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.3.2",
+    "slo_description": "prove different trigonometric relations using the identities mentioned in SLO 8.3.1;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.4.1",
+    "slo_description": "convert the product of sine and cosine into sum or difference and vice versa;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Trigonometric Identities",
+    "slo_code": "8.4.2",
+    "slo_description": "apply the sum or difference of sine and cosine as products of sine and cosine, and vice versa."
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.1.1",
+    "slo_description": "describe trigonometric functions;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.1.2",
+    "slo_description": "find the domain and range of trigonometric functions;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.1.3",
+    "slo_description": "distinguish between even and odd trigonometric functions;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.1.4",
+    "slo_description": "describe the periodicity of trigonometric functions numerically;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.1.5",
+    "slo_description": "find the maximum value, minimum value and amplitude of a given function of the following types: a. a + b sin θ, b. a + b cos θ, c. a + b sin(cθ + d), d. a + b cos(cθ + d), where a, b, c and d are real numbers;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.2.1",
+    "slo_description": "describe the following properties for sin θ, cos θ and tan θ: a. periodic property, e.g., sin(θ ± 2π) = sin θ, b. odd property, e.g., sin(-θ) = -sin θ, c. translation property, e.g., sin(θ - π) = -sin θ and sin(π - θ) = sin θ;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.2.2",
+    "slo_description": "draw the graph of trigonometric functions of sine, cosine, tangent, secant and cosecant, cotangent within the domain -2π to 2π;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.2.3",
+    "slo_description": "sketch the trigonometric functions of the form a sin(bθ), a cos(bθ), and a tan(bθ), where a and b are integers;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.2.4",
+    "slo_description": "interpret the graphs of trigonometric functions and their reciprocals focusing on periodicity, even/odd nature and extreme values;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Trigonometric Functions and their Graphs",
+    "slo_code": "9.2.5",
+    "slo_description": "apply the concepts of trigonometric functions, identities, graphs, periodicity, even/odd functions, and extreme values to the real world problems."
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.1.1",
+    "slo_description": "describe principal trigonometric functions and inverse trigonometric functions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.1.2",
+    "slo_description": "find the domain and range of principal trigonometric functions and inverse trigonometric functions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.1.3",
+    "slo_description": "draw the graph of inverse trigonometric functions of cosine, sine, tangent, secant, cosecant and cotangent;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.2.1",
+    "slo_description": "prove addition and subtraction formulae of inverse trigonometric functions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.2.2",
+    "slo_description": "prove inverse trigonometric identities using the addition and subtraction formulae of inverse trigonometric functions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.3.1",
+    "slo_description": "solve trigonometric equations of the type sin θ = k, cos θ = k and tan θ = k where k is constant;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.3.2",
+    "slo_description": "find the general solution or principal solution of a trigonometric equation, and discard extraneous roots by considering the period of the trigonometric function;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.3.3",
+    "slo_description": "solve the following types of trigonometric equations graphically: a. sin θ = θ/2, b. cos θ = θ, c. tan θ = 2θ, where -π/2 < θ < π/2;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Inverse Trigonometric Functions and Trigonometric Equations",
+    "slo_code": "10.3.4",
+    "slo_description": "apply the concepts of inverse trigonometric functions and equations to the real world problems."
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.1",
+    "slo_description": "explain scalar and vector quantities;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.2",
+    "slo_description": "describe magnitude of the following vectors: a. equal vectors, b. negative of a vector, c. unit vector, d. zero / null vector, e. position vector, f. parallel vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.3",
+    "slo_description": "represent a vector graphically;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.4",
+    "slo_description": "apply the concepts of multiplying a vector by a scalar, and addition and subtraction of two vectors, graphically;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.5",
+    "slo_description": "represent a vector in a Cartesian plane by describing the fundamental unit vectors î and ĵ;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.6",
+    "slo_description": "find the unit vector in the direction of a given vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.1.7",
+    "slo_description": "find the position vector of a point which divides the line segment joining two points in a given ratio;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.1",
+    "slo_description": "describe rectangular coordinates in space;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.2",
+    "slo_description": "represent a vector in space by using the fundamental unit vectors î, ĵ and k̂;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.3",
+    "slo_description": "find the distance between two points in space;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.4",
+    "slo_description": "apply the concepts of multiplying a vector by a scalar, and addition and subtraction of two vectors in three dimensions;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.5",
+    "slo_description": "find the magnitude of a vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.6",
+    "slo_description": "find the unit vector in the direction of a given vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.7",
+    "slo_description": "prove the following laws: a. commutative law for vector addition, b. associative law for vector addition, c. 0 as additive identity, d. -z as additive inverse of z;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.2.8",
+    "slo_description": "apply concepts of vectors in space to the real world problems;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.1",
+    "slo_description": "explain the dot or scalar product of two vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.2",
+    "slo_description": "interpret the dot or scalar product graphically;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.3",
+    "slo_description": "prove that: a. î · î = ĵ · ĵ = k̂ · k̂ = 1, b. î · ĵ = ĵ · k̂ = k̂ · î = 0;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.4",
+    "slo_description": "find the dot product of two vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.5",
+    "slo_description": "solve problems based on the condition of orthogonality of two vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.6",
+    "slo_description": "find the angle between two vectors using dot product;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.7",
+    "slo_description": "describe the direction cosines of a vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.8",
+    "slo_description": "find the direction cosines of a vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.9",
+    "slo_description": "prove that the sum of the squares of direction cosines is unity;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.10",
+    "slo_description": "find the projection of a vector along another vector;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.11",
+    "slo_description": "solve problems related to SLO 11.3.4, 11.3.7 and 11.3.9;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.3.12",
+    "slo_description": "apply the concepts of dot product of vectors to the real world problems;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.1",
+    "slo_description": "describe cross or vector product of two vectors with its geometrical illustration;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.2",
+    "slo_description": "describe the properties of cross or vector product;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.3",
+    "slo_description": "prove that: a. î × î = ĵ × ĵ = k̂ × k̂ = 0, b. î × ĵ = -ĵ × î = k̂, c. ĵ × k̂ = -k̂ × ĵ = î, d. k̂ × î = -î × k̂ = ĵ;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.4",
+    "slo_description": "find the cross product of two vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.5",
+    "slo_description": "prove that the magnitude of A × B represents the area of a parallelogram with adjacent sides A and B;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.6",
+    "slo_description": "determine the condition of parallel vectors of two non-zero vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.7",
+    "slo_description": "solve problems using condition of parallel vectors of two non-zero vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.8",
+    "slo_description": "prove A × B = -(B × A) with the help of given vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.9",
+    "slo_description": "solve problems related to SLO 11.4.4 and 11.4.8;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.4.10",
+    "slo_description": "apply the concepts of cross product of vectors to the real world problems;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.1",
+    "slo_description": "describe the scalar triple product of vectors in terms of components or determinant form;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.2",
+    "slo_description": "find the scalar triple product of vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.3",
+    "slo_description": "prove that: a. î · (ĵ × k̂) = ĵ · (k̂ × î) = k̂ · (î × ĵ) = 1, b. î · (k̂ × ĵ) = ĵ · (î × k̂) = k̂ · (ĵ × î) = -1;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.4",
+    "slo_description": "state that the dot and cross are interchangeable in the scalar triple product;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.5",
+    "slo_description": "solve problems related to SLO 11.5.2 and 11.5.4;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.6",
+    "slo_description": "find the volume of the following solids determined by three given vectors: a. parallelepiped, b. tetrahedron;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.7",
+    "slo_description": "describe coplanar vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.8",
+    "slo_description": "determine the condition for co-planarity of three vectors;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Vectors",
+    "slo_code": "11.5.9",
+    "slo_description": "solve problems using the condition of co-planarity of three vectors."
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.1",
+    "slo_description": "describe the equation of straight line parallel to coordinate axes;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.2",
+    "slo_description": "describe the following forms of equation of a straight line: a. point - slope form, b. slope - intercept form, c. two points form, d. two intercepts form, e. normal form, f. symmetric form;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.3",
+    "slo_description": "convert the general form of the equation of a straight line into the forms mentioned in SLO 12.1.2;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.4",
+    "slo_description": "find the distance between: a. a point and a line, b. two parallel lines;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.5",
+    "slo_description": "describe concurrent lines and the point of concurrency;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.6",
+    "slo_description": "find the equations of the medians, altitudes and perpendicular bisectors of a triangle for the given vertices of a triangle;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.7",
+    "slo_description": "determine the condition of concurrency of three straight lines; (Note: When equations or vertices are given.)"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.1.8",
+    "slo_description": "prove that in a triangle, the three: a. perpendicular bisectors are concurrent (circum-centre), b. medians are concurrent (centroid), c. altitudes are concurrent (orthocentre);"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.2.1",
+    "slo_description": "find the angle between two intersecting lines;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.2.2",
+    "slo_description": "find the equation of the family of lines passing through the point of intersection of two given lines;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.2.3",
+    "slo_description": "calculate the angles of a triangle when the slopes of the sides are given;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.3.1",
+    "slo_description": "find the area of a triangular region whose vertices are given;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.3.2",
+    "slo_description": "find the area of a quadrilateral region whose vertices are given;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.4.1",
+    "slo_description": "define the second degree homogeneous equations in two variables;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.4.2",
+    "slo_description": "find the equation of the pair of lines represented jointly by the second degree homogeneous equation ax² + 2hxy + by² = 0;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.4.3",
+    "slo_description": "determine the nature of the lines of ax² + 2hxy + by² = 0, using the discriminant D = √(h² - ab);"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.4.4",
+    "slo_description": "find the acute angle between a pair of straight lines passing through the origin;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Straight Line",
+    "slo_code": "12.4.5",
+    "slo_description": "solve the real world problems using the concepts of analytical geometry."
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.1",
+    "slo_description": "describe the following types of intervals: a. open interval, b. closed interval, c. semi-open and semi-closed intervals;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.2",
+    "slo_description": "represent the intervals mentioned in SLO 13.1.1 on a number line;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.3",
+    "slo_description": "describe a function as a rule of correspondence and notation of a function, its domain, codomain and range, including one-one and onto functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.4",
+    "slo_description": "find the value of a function for given values of dependent and independent variables;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.5",
+    "slo_description": "identify functions as: a. algebraic functions, b. transcendental functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.6",
+    "slo_description": "describe various transcendental functions such as trigonometric functions, inverse trigonometric functions, logarithmic functions, exponential functions and modulus functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.7",
+    "slo_description": "describe quadratic and square root functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.8",
+    "slo_description": "describe: a. explicit and implicit functions, b. even and odd functions, c. parametric equations of functions such as x = at², y = 2at, x = a sec θ, y = b tan θ, d. piecewise functions, such as y = { x when 0 ≤ x < 1; x - 1 when 1 ≤ x ≤ 2 };"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.9",
+    "slo_description": "find the domain and range of algebraic functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.10",
+    "slo_description": "find the domain and range of transcendental functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.11",
+    "slo_description": "solve problems related to exponential and logarithmic functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.1.12",
+    "slo_description": "solve compound interest problems using exponential function;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.2.1",
+    "slo_description": "describe inverse of a function and its notation;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.2.2",
+    "slo_description": "find the inverse of a function and its domain and range;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.1",
+    "slo_description": "plot the graph of the function y = xⁿ (n ≠ 0), where n is a rational number;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.2",
+    "slo_description": "find the equation of a quadratic function f(x) = ax² + bx + c based on the given graph y = a(x - p)(x - q), where the curve intersects the x-axis at (p, 0) and (q, 0), and passing through the point (x₁, y₁);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.3",
+    "slo_description": "sketch the graph of a quadratic function using its factors;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.4",
+    "slo_description": "distinguish among linear, quadratic and square root functions graphically;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.5",
+    "slo_description": "interpret the graph of exponential and logarithmic function;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.6",
+    "slo_description": "draw the graph of the modulus function of the form y = |x| and y = c × |x ± a| ± b, where a and b are rational numbers;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.7",
+    "slo_description": "find the domain and range of a function using its graph;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.8",
+    "slo_description": "interpret the relation between a one-one function and its inverse through a graph;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.9",
+    "slo_description": "illustrate the transformations of a graph through: a. horizontal shift, b. vertical shift, c. scaling (using scale factor) (FA);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.3.10",
+    "slo_description": "interpret the graph/sketch of piecewise functions, such as y = { x when 0 ≤ x < 1; x - 1 when 1 ≤ x ≤ 2 };"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.1",
+    "slo_description": "describe the following phrases: a. x → 0, b. x → a, c. x → ∞;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.2",
+    "slo_description": "describe the limit of a sequence;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.3",
+    "slo_description": "find the limit of a sequence;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.4",
+    "slo_description": "describe the limit of a function;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.5",
+    "slo_description": "state theorems of limits for the sum, difference, power, product, and quotient of functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.6",
+    "slo_description": "find the limit of a function using the theorems of limits;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.7",
+    "slo_description": "evaluate the limits of functions of the following forms: a. (xⁿ - aⁿ)/(x - a), (x - a)/(√x - √a) when x → a, b. (1 + 1/x)ˣ when x → ∞, c. (1 + x)^(1/x), (√(x + a) - √a)/x, (aˣ - 1)/x, ((1 + x)ⁿ - 1)/x, and (sin x)/x, when x is in radian and x → 0;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.4.8",
+    "slo_description": "evaluate the limits of different algebraic, exponential, logarithmic and trigonometric functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.5.1",
+    "slo_description": "determine the existence and non-existence of limit of a function by illustrating the left hand and right hand limits;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.5.2",
+    "slo_description": "describe the continuity of a function at a point and in an interval;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.5.3",
+    "slo_description": "determine the continuity and discontinuity of a function at a point and in an interval;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Functions and Limits",
+    "slo_code": "13.5.4",
+    "slo_description": "apply the concepts of logarithm and exponential functions, limit of a function and its continuity to the following real world problems: a. growth and decay, b. finance, c. economics, d. surveying, e. navigation, f. astronomy, g. growth rate of sales, h. rate of change in sales, i. predicting long-term stock prices."
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.1",
+    "slo_description": "distinguish between independent and dependent variables;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.2",
+    "slo_description": "determine the approximate value of the corresponding change in the dependent variable when the independent variable is increased or decreased;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.3",
+    "slo_description": "explain the concept of rate of change;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.4",
+    "slo_description": "distinguish between the average rate of change and the instantaneous rate of change;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.5",
+    "slo_description": "solve problems based on the average rate of change and the instantaneous rate of change;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.6",
+    "slo_description": "describe the derivative or differential coefficient of a function as the instantaneous rate of change of the dependent variable with respect to the independent variable and its notation for derivatives;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.7",
+    "slo_description": "find the derivative of the function using the definition of the derivative, or by first principles or by ab-initio: a. y = xⁿ where n ∈ Q, represents the set of rational numbers, b. y = (ax + b)ⁿ, where n = p/q and p, q are integers such that q ≠ 0;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.1.8",
+    "slo_description": "find the derivative of algebraic functions using the direct method (power rule);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.2.1",
+    "slo_description": "find the derivative of: a. any constant multiple of a function, b. sum (or difference) of two functions, c. product of two functions, d. quotient of two functions;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.2.2",
+    "slo_description": "determine the derivative of a polynomial or rational functions with reference to the combination of differentiation rules mentioned in SLO 14.2.1;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.3.1",
+    "slo_description": "describe the chain rule e.g., dy/dx = (dy/du) × (du/dx), when y = f(u), u = g(x) and dy/dx = 1/(dx/dy);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.3.2",
+    "slo_description": "solve problems related to the chain rule;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.3.3",
+    "slo_description": "find the derivative of implicit functions;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.4.1",
+    "slo_description": "find the derivative of trigonometric functions by first principles;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.4.2",
+    "slo_description": "find the derivative of trigonometric functions using the direct method;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.4.3",
+    "slo_description": "find the derivative of inverse trigonometric functions using formulae;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.5.1",
+    "slo_description": "find the derivative of eˣ and aˣ by first principles;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.5.2",
+    "slo_description": "find the derivative of ln x and logₐ x by first principles;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.5.3",
+    "slo_description": "find the derivative of exponential and logarithmic functions using the direct method;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.5.4",
+    "slo_description": "determine the derivative of algebraic expressions involving product, quotient and power using the laws of logarithms;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.6.1",
+    "slo_description": "find the derivative of an: a. hyperbolic functions (sinh x, cosh x, tanh x, cosech x, sech x and coth x), b. inverse hyperbolic functions (sinh⁻¹x, cosh⁻¹x, tanh⁻¹x, cosech⁻¹x, sech⁻¹x, and coth⁻¹x);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.7.1",
+    "slo_description": "find the velocity and acceleration of an object moving along a straight line using differentiation when displacement is given;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.7.2",
+    "slo_description": "apply the concepts of differentiation to the following real world problems: a. profits on diminishing returns, b. financial investments, c. population growth, d. spread of diseases, e. movement of particles, f. time-speed in transportation;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.8.1",
+    "slo_description": "define a function of two independent variables e.g., z = f(x, y);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.8.2",
+    "slo_description": "explain partial derivatives of the first order;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Differentiation",
+    "slo_code": "14.8.3",
+    "slo_description": "solve problems related to partial derivatives of the first order."
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.1.1",
+    "slo_description": "find the higher order derivatives of algebraic, trigonometric, exponential and logarithmic functions;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.1.2",
+    "slo_description": "find the second derivative of implicit, inverse trigonometric and parametric functions;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.1",
+    "slo_description": "explain differentials to approximate the change in a quantity;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.2",
+    "slo_description": "interpret derivatives geometrically;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.3",
+    "slo_description": "calculate the relative error and percentage error in using a differential approximation (volume of a cube and sphere);"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.4",
+    "slo_description": "find the gradient of a curve at a point;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.5",
+    "slo_description": "find the angle of intersection of two curves;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.6",
+    "slo_description": "find the equation of the tangent and normal to the curve at a point;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.7",
+    "slo_description": "state Maclaurin's and Taylor's theorems;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.2.8",
+    "slo_description": "expand sin x, cos x, tan x, aˣ, eˣ, logₐ(1 + x) and ln(1 + x) using Maclaurin's and Taylor's theorems;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.1",
+    "slo_description": "find the point on a curve where the tangent is parallel to the given line;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.2",
+    "slo_description": "apply the first derivative rule to identify increasing and decreasing functions;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.3",
+    "slo_description": "define critical and stationary points;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.4",
+    "slo_description": "illustrate Global extrema (absolute extrema) and local extrema (relative extrema);"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.5",
+    "slo_description": "apply the second derivative rule to examine a given function for extreme values;"
+  },
+  {
+    "unit_number": 15,
+    "unit_name": "Higher Order Derivatives and their Applications",
+    "slo_code": "15.3.6",
+    "slo_description": "apply the concepts of higher order derivatives to the real world problems."
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.1.1",
+    "slo_description": "describe vector valued functions;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.1.2",
+    "slo_description": "identify domain and range of vector valued functions;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.1.3",
+    "slo_description": "describe scalar valued functions;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.1.4",
+    "slo_description": "differentiate between scalar and vector valued functions;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.1.5",
+    "slo_description": "construct vector valued functions;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.2.1",
+    "slo_description": "explain the derivative of vector function f(t) = f₁(t)i + f₂(t)j + f₃(t)k, where f₁(t), f₂(t) and f₃(t) are differentiable functions of a scalar variable t, and the derivative is given by df/dt = (df₁/dt)i + (df₂/dt)j + (df₃/dt)k;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.2.2",
+    "slo_description": "calculate the velocity and acceleration of a position vector f(t) = x(t)i + y(t)j + z(t)k, using vector differentiation;"
+  },
+  {
+    "unit_number": 16,
+    "unit_name": "Vector Differentiation",
+    "slo_code": "16.2.3",
+    "slo_description": "apply the concepts of vector valued functions to the real world problems in engineering and transportation."
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.1.1",
+    "slo_description": "describe the general antiderivative of a function;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.1.2",
+    "slo_description": "identify the terms and notations for antiderivatives;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.1.3",
+    "slo_description": "find the indefinite integrals to establish a relationship between basic standard integral formulae and their corresponding differentiation formulae;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.2.1",
+    "slo_description": "describe the following rules of integration: a. ∫ (d/dx)[f(x)]dx = (d/dx)[∫ f(x)dx] = f(x) + c, where 'c' is the constant of integration, b. the integral of the product of a constant and a function is the product of the constant and the integral of the function, c. the integral of the sum of a finite number of functions is equal to the sum of their integrals;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.2.2",
+    "slo_description": "prove the results for the following integrals using the standard differentiation formulae: a. ∫ [f(x)]ⁿ f'(x) dx = [f(x)]^(n+1)/(n + 1) + c, b. ∫ (f'(x)/f(x)) dx = ln|f(x)| + c, c. ∫ e^(ax)[a f(x) + f'(x)] dx = f(x)e^(ax), where 'a' is a constant;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.2.3",
+    "slo_description": "evaluate indefinite integrals;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.3.1",
+    "slo_description": "explain the following methods of integration: a. basic substitution, b. trigonometric substitutions;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.3.2",
+    "slo_description": "evaluate the integrals using the appropriate method of substitution;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.4.1",
+    "slo_description": "explain the formula of integration by parts;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.4.2",
+    "slo_description": "evaluate the integrals using the integration by parts;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.5.1",
+    "slo_description": "find ∫ (f(x)/g(x)) dx using partial fractions where f(x) and g(x) are algebraic functions and g(x) ≠ 0;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.1",
+    "slo_description": "define definite integral;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.2",
+    "slo_description": "explain the terms integrand, limits of integration and variable of integration;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.3",
+    "slo_description": "describe the trapezium rule to estimate the value of a definite integral;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.4",
+    "slo_description": "describe the fundamental theorem of integral calculus to recognise the following basic properties: a. ∫(a to a) f(x)dx = 0, b. ∫(a to b) f(x)dx = -∫(b to a) f(x)dx, c. ∫(a to b) f(x)dx = ∫(a to c) f(x)dx + ∫(c to b) f(x)dx where a < c < b, d. ∫(-a to a) f(x)dx = 2 ∫(0 to a) f(x)dx when f(-x) = f(x), and 0 when f(-x) = -f(x);"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.5",
+    "slo_description": "evaluate definite integrals;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.6",
+    "slo_description": "describe the definite integral as the area under the curve with respect to the x-axis;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.6.7",
+    "slo_description": "calculate the area under the curve using definite integrals;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.7.1",
+    "slo_description": "identify distance and speed as scalar quantities, and displacement, velocity, and acceleration as vector quantities;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.7.2",
+    "slo_description": "determine the volume of revolution about one of the axes;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.7.3",
+    "slo_description": "interpret displacement-time graphs and velocity-time graphs;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.7.4",
+    "slo_description": "apply the concepts of integration to the real world problems involving the volume of a container and the growth rate of a population;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.1",
+    "slo_description": "explain the concept of ordinary differential equation (ODE), order and degree of a differential equation;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.2",
+    "slo_description": "construct first order differential equations from practical situations;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.3",
+    "slo_description": "solve differential equations of the first order and first degree by separating the variables;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.4",
+    "slo_description": "explain homogeneous function and homogeneous differential equations;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.5",
+    "slo_description": "solve homogeneous differential equations of first order and first degree using suitable substitution;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.6",
+    "slo_description": "solve word problems related to differentiation and integration, e.g., finding displacement from velocity and velocity from acceleration, population growth and decay;"
+  },
+  {
+    "unit_number": 17,
+    "unit_name": "Integration",
+    "slo_code": "17.8.7",
+    "slo_description": "apply the concepts of mechanics to the real world problems involving motion of vehicles on roads and projectile motion."
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.1.1",
+    "slo_description": "describe non-linear equations;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.1.2",
+    "slo_description": "differentiate between linear and non-linear equations;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.1",
+    "slo_description": "explain the basic principles of selection of initial roots for solving a non-linear equation in one variable;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.2",
+    "slo_description": "explain the following three iterative methods of solving non-linear equations: a. bisection method, b. regular-falsi method, c. Newton Raphson method;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.3",
+    "slo_description": "solve non-linear equations up to three iterations using the methods in SLO 18.2.2;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.4",
+    "slo_description": "apply the concepts of non-linear equations to the real world problems in chemical reactions and cryptography;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.5",
+    "slo_description": "estimate a root of an equation either graphically or by identifying a sign change;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.6",
+    "slo_description": "describe the order of accuracy;"
+  },
+  {
+    "unit_number": 18,
+    "unit_name": "Numerical Solution of Nonlinear Equations",
+    "slo_code": "18.2.7",
+    "slo_description": "analyse the order of accuracy of the methods mentioned in SLO 18.2.2."
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.1.1",
+    "slo_description": "describe conics and members of its family, i.e., circle, parabola, ellipse and hyperbola;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.1",
+    "slo_description": "explain the circle and its elements;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.2",
+    "slo_description": "derive the equation of a circle in standard form (x - h)² + (y - k)² = r²;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.3",
+    "slo_description": "describe the general equation of a circle x² + y² + 2gx + 2fy + c = 0;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.4",
+    "slo_description": "find the centre and radius of a circle using the general and standard forms of the equation;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.5",
+    "slo_description": "sketch a circle when its elements are given;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.6",
+    "slo_description": "find the equation of a circle passing through: a. three non-collinear points, b. two points and having its centre on a given line, c. two points and equation of tangent at one of these points is known, d. two points and touching a given line, etc.;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.2.7",
+    "slo_description": "solve word problems related to circles;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.1",
+    "slo_description": "determine the condition when a line intersects a circle;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.2",
+    "slo_description": "determine the condition when a line touches a circle;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.3",
+    "slo_description": "find the equation of a tangent to a circle in the slope-intercept form;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.4",
+    "slo_description": "find the equations of a tangent and a normal to a circle: a. at a given point on the circle, b. parallel to a given line, c. perpendicular to a given line;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.5",
+    "slo_description": "determine whether a point lies inside, on or outside a circle;"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.6",
+    "slo_description": "determine the nature of tangents through the points: a. inside the circle (no real tangent), b. on the circle (one real tangent), c. outside the circle (two real tangents);"
+  },
+  {
+    "unit_number": 19,
+    "unit_name": "Circles",
+    "slo_code": "19.3.7",
+    "slo_description": "calculate the length of the tangent to a circle from an external point to a circle."
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.1.1",
+    "slo_description": "describe parabola and its elements;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.2.1",
+    "slo_description": "derive the general form and standard form of the equation of a parabola;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.2.2",
+    "slo_description": "find the elements of a parabola when its equation is given;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.2.3",
+    "slo_description": "sketch a parabola using its given elements;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.2.4",
+    "slo_description": "find the equation of a parabola using its given elements;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.2.5",
+    "slo_description": "solve problems related to parabolas;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.3.1",
+    "slo_description": "determine the condition for a line to be tangent to a parabola at a point;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.3.2",
+    "slo_description": "find the equations of a tangent and a normal to a parabola: a. at a given point on the parabola, b. parallel to a given line, c. perpendicular to a given line;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.3.3",
+    "slo_description": "solve problems related to the tangents and normals to a parabola;"
+  },
+  {
+    "unit_number": 20,
+    "unit_name": "Parabola",
+    "slo_code": "20.4.1",
+    "slo_description": "apply the concepts of parabola to the real world problems involving: a. suspension (such as the shape of suspension bridge), b. reflection problems (such as the focus of parabolic reflectors)."
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.1.1",
+    "slo_description": "describe ellipse and its elements;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.1.2",
+    "slo_description": "explain the concept that a circle is a special case of an ellipse, when the two foci coincide at the centre, and the major and minor axes are equal in length;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.2.1",
+    "slo_description": "derive the standard form of the equation of an ellipse;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.2.2",
+    "slo_description": "find the equation of an ellipse using its given elements;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.2.3",
+    "slo_description": "find the elements of an ellipse by converting a given equation to its standard form;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.2.4",
+    "slo_description": "sketch an ellipse using the given elements;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.2.5",
+    "slo_description": "solve problems related to ellipse;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.3.1",
+    "slo_description": "determine the points of intersection of an ellipse with a line and the condition of tangency;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.3.2",
+    "slo_description": "find the equation of the tangent and normal to an ellipse: a. at a given point on the ellipse, b. which is parallel to a given line, c. which is perpendicular to a given line;"
+  },
+  {
+    "unit_number": 21,
+    "unit_name": "Ellipse",
+    "slo_code": "21.4.1",
+    "slo_description": "apply the concepts of an ellipse to the real world problems: a. satellite orbit in space, b. elliptic motion of electrons in an atom around the nucleus."
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.1.1",
+    "slo_description": "describe hyperbola and its elements;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.2.1",
+    "slo_description": "derive the standard form of equation of a hyperbola;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.2.2",
+    "slo_description": "find the equation of a hyperbola using its given elements;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.2.3",
+    "slo_description": "find the elements of hyperbola given in SLO 22.2.1 by converting a given equation to its standard form;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.2.4",
+    "slo_description": "sketch a hyperbola using the given elements;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.2.5",
+    "slo_description": "solve problems related to hyperbola;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.3.1",
+    "slo_description": "determine the points of intersection of a hyperbola with a line, including the condition of tangency;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.3.2",
+    "slo_description": "find the equation of the tangent and normal to a hyperbola: a. at a given point on the hyperbola, b. parallel to a given line, c. perpendicular to a given line;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.3.3",
+    "slo_description": "solve problems related to tangents and normal to hyperbolas;"
+  },
+  {
+    "unit_number": 22,
+    "unit_name": "Hyperbola",
+    "slo_code": "22.4.1",
+    "slo_description": "apply the concepts of hyperbola to the real world problems such as radio system used for hyperbolic functions."
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.1.1",
+    "slo_description": "explain MAPLE integrated development environment;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.1.2",
+    "slo_description": "identify basic MAPLE commands;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.1.3",
+    "slo_description": "apply MAPLE as a calculator;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.1.4",
+    "slo_description": "use online MAPLE help;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.2.1",
+    "slo_description": "apply MAPLE commands to: a. find the factors of a polynomial, b. expand an expression, c. simplify an expression, d. simplify a rational expression, e. find the value of an expression by substituting value;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.3.1",
+    "slo_description": "apply MAPLE commands to: a. plot a two-dimensional graph, b. demonstrate domain and range of a plot, c. sketch parametric equations, d. use plotting options;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.4.1",
+    "slo_description": "identify matrix and vector entry arrangement through MAPLE;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.4.2",
+    "slo_description": "apply matrix operations;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.4.3",
+    "slo_description": "find the inverse and transpose of a matrix;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.5.1",
+    "slo_description": "apply MAPLE graphic commands for two-dimensional plot of an expression (or a function);"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.5.2",
+    "slo_description": "apply MAPLE package plots for plotting different types of functions;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.6.1",
+    "slo_description": "evaluate the limit of a function using MAPLE command limit;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.6.2",
+    "slo_description": "apply MAPLE command iscont to test continuity of a function at a point and in a given interval;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.7.1",
+    "slo_description": "differentiate a function using MAPLE command diff;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.8.1",
+    "slo_description": "determine higher order derivative of a function using MAPLE command diff repeatedly;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.8.2",
+    "slo_description": "apply MAPLE command maximize and minimize to compute the maximum and minimum value of a function;"
+  },
+  {
+    "unit_number": 23,
+    "unit_name": "MAPLE",
+    "slo_code": "23.9.1",
+    "slo_description": "evaluate definite and indefinite integrals using MAPLE command int."
+  }
+]
