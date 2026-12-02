@@ -2169,3 +2169,4 @@
     "correct_answer": "x = 90°, 228.59°, 311.41°",
     "explanation": "4sin²x - sin x - 3 = 0 => (sin x - 1)(4sin x + 3) = 0. sin x = 1 gives 90°; sin x = -3/4 gives 180° + 48.59° = 228.59° and 360° - 48.59° = 311.41°."
   }
+]
