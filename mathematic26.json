@@ -4975,7 +4975,6 @@
     "correct_answer": "sin²θ sec θ",
     "explanation": "f(-θ) = sin²(-θ) sec(-θ) = (-sin θ)² sec θ = sin²θ sec θ = f(θ)."
   },
-[
   {
     "id": 201901,
     "year": 2019,
