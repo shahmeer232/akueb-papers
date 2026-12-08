@@ -1,0 +1,1124 @@
+[
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.1.1",
+    "slo_description": "discuss that all physical quantities consist of a numerical magnitude and a unit;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.1.2",
+    "slo_description": "determine appropriate values of physical quantities;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.1.3",
+    "slo_description": "identify the SI base quantities and their units;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.1.4",
+    "slo_description": "discuss derived units as products or quotients of the SI base units;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.1.5",
+    "slo_description": "use SI base units to check the homogeneity of physical equations;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.2.1",
+    "slo_description": "describe the concept of dimensions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.2.2",
+    "slo_description": "discuss various physical quantities in terms of their dimensions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.2.3",
+    "slo_description": "show the homogeneity of physical equations by using dimensions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.2.4",
+    "slo_description": "derive the formula for physical quantities by using dimensions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.3.1",
+    "slo_description": "differentiate between precision and accuracy;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.3.2",
+    "slo_description": "analyse the accuracy and precision of data collected using different measuring instruments;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.4.1",
+    "slo_description": "solve word problems related to uncertainty in derived quantity with correct number of significant figures;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Physical Quantities and Measurement",
+    "slo_code": "1.4.2",
+    "slo_description": "justify that all measurements contain uncertainty."
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.1.1",
+    "slo_description": "differentiate between scalar and vector quantities;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.1.2",
+    "slo_description": "define resultant, negative, unit, null, position, and equal vectors;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.2.1",
+    "slo_description": "analyse a vector into its rectangular components;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.2.2",
+    "slo_description": "explain the sum of vectors using perpendicular components;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.2.3",
+    "slo_description": "calculate the resultant of two vectors by rectangular component method;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.3.1",
+    "slo_description": "define scalar product of two vectors;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.3.2",
+    "slo_description": "exemplify scalar product of two vectors in terms of angle between them;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.3.3",
+    "slo_description": "describe properties of scalar product of two vectors;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.4.1",
+    "slo_description": "define vector product of two vectors;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.4.2",
+    "slo_description": "exemplify vector product of two vectors in terms of angle between them;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Scalars and Vectors",
+    "slo_code": "2.4.3",
+    "slo_description": "describe properties of vector product of two vectors."
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.1.1",
+    "slo_description": "derive equations of motion for a body moving with a uniform acceleration in a straight line;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.1.2",
+    "slo_description": "solve word problems related to uniformly accelerated motion including free fall using appropriate equations;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.1",
+    "slo_description": "describe law of conservation of linear momentum;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.2",
+    "slo_description": "exemplify the law of conservation of momentum in: a. karate chops to break a pile of bricks, b. car crashes, c. ball and bat, d. motion under thrust of a rocket in a straight line;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.3",
+    "slo_description": "derive the relation between force and the rate of change of momentum;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.4",
+    "slo_description": "define elastic and inelastic collision;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.5",
+    "slo_description": "apply law of conservation of momentum to study the special cases of elastic collision between two bodies in one dimension;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.2.6",
+    "slo_description": "apply law of conservation of momentum in one dimension in solving word problems;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.3.1",
+    "slo_description": "describe work as the dot product of force and displacement;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.3.2",
+    "slo_description": "deduce the work done from the force displacement graphs;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.4.1",
+    "slo_description": "differentiate between conservative and non-conservative field;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.5.1",
+    "slo_description": "deduce the work-energy theorem in non-resistive and resistive medium;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Motion in One Dimension",
+    "slo_code": "3.5.2",
+    "slo_description": "solve word problems related to the work-energy theorem."
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.1.1",
+    "slo_description": "explain projectile motion;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.1.2",
+    "slo_description": "derive the relation for: a. time of flight, b. maximum height, c. horizontal range of a projectile, d. maximum horizontal range of a projectile;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.1.3",
+    "slo_description": "solve word problems related to the given relations (a, b, c and d);"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.1.4",
+    "slo_description": "predict qualitatively the effect of air resistance on the motion of a projectile;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.2.1",
+    "slo_description": "describe angular displacement, angular velocity and angular acceleration;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.2.2",
+    "slo_description": "derive the relationship between linear and angular displacement, velocity and acceleration;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.2.3",
+    "slo_description": "solve word problems related to the rotational motion;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.3.1",
+    "slo_description": "define centripetal force and centripetal acceleration;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.3.2",
+    "slo_description": "derive centripetal acceleration when speed is uniform;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.3.3",
+    "slo_description": "justify that a centrifuge is used to separate materials using centripetal force;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.3.4",
+    "slo_description": "explain that the objects in orbiting satellites appear to be weightless;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.3.5",
+    "slo_description": "describe that artificial gravity is created to counter weightlessness;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.4.1",
+    "slo_description": "explain moment of inertia and its SI unit with dimension;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.4.2",
+    "slo_description": "compare the moment of inertia in rod, ring, disc and sphere;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.4.3",
+    "slo_description": "derive relationship between torque, moment of inertia and angular acceleration;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.4.4",
+    "slo_description": "solve word problems related to the given relationships;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.5.1",
+    "slo_description": "explain angular momentum and its SI unit with dimension;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.5.2",
+    "slo_description": "solve word problems related to angular momentum;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.5.3",
+    "slo_description": "explain the law of conservation of angular momentum;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Motion in Two Dimensions",
+    "slo_code": "4.5.4",
+    "slo_description": "illustrate the applications of conservation of angular momentum in: a. flywheels to store rotational energy, b. gyroscopes in navigation system, c. ice skaters to adjust their angular velocity."
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.1.1",
+    "slo_description": "distinguish between the structures of crystalline, amorphous and polymeric solids;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.2.1",
+    "slo_description": "describe the deformation of solids in one dimension;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.3.1",
+    "slo_description": "describe terms elastic deformation, plastic deformation and elastic limit;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.4.1",
+    "slo_description": "define stress, strain and Young modulus;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.4.2",
+    "slo_description": "interpret force extension graph for a deformed material;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.4.3",
+    "slo_description": "solve word problems related to Young modulus;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.4.4",
+    "slo_description": "use daily life objects to explain stress, strain and Young modulus;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Deformation in Solids",
+    "slo_code": "5.5.1",
+    "slo_description": "determine the elastic potential energy of a material by using E = ½ Fx = ½ kx²."
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.1.1",
+    "slo_description": "describe upthrust;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.1.2",
+    "slo_description": "solve word problems using Upthrust = ρgV;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.1.3",
+    "slo_description": "state the principle of floatation in terms of upthrust;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.1.4",
+    "slo_description": "state Archimedes’ principle of floatation;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.1.5",
+    "slo_description": "justify that ships are engineered to float in the sea;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.2.1",
+    "slo_description": "define the following terms: a. streamline flow (laminar flow), b. turbulent flow, c. incompressible flow;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.2.2",
+    "slo_description": "state the conditions required for turbulent flow;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.3.1",
+    "slo_description": "derive the equation of continuity;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.3.2",
+    "slo_description": "explain that squeezing one end of a rubber pipe results in increase in flow velocity at the other end;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.3.3",
+    "slo_description": "solve word problems related to the equation of continuity;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.4.1",
+    "slo_description": "derive Bernoulli’s equation;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.4.2",
+    "slo_description": "justify that the difference in pressure can arise from different rates of flow of a fluid;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.4.3",
+    "slo_description": "explain Bernoulli effect in the following cases: a. atomizer, b. swing of ball, c. the lift of golf ball (the magnus effect), d. venturi duct;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.5.1",
+    "slo_description": "define the following terms: a. viscous fluids, b. non-viscous fluids;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.5.2",
+    "slo_description": "describe that viscous force in a fluid causes a retarding force on an object moving through it;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.5.3",
+    "slo_description": "explain that real fluids are viscous fluids;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.5.4",
+    "slo_description": "describe the following terms: a. fluid friction, b. super fluidity;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Fluids Dynamics",
+    "slo_code": "6.5.5",
+    "slo_description": "use different liquids in the surroundings to explain fluid friction and super fluidity."
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.1.1",
+    "slo_description": "define periodic and non-periodic oscillation;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.1.2",
+    "slo_description": "describe Simple Harmonic Motion (S.H.M.);"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.2.1",
+    "slo_description": "define the following terms in the context of oscillations: a. displacement, b. amplitude, c. period, d. frequency, e. angular frequency, f. phase difference;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.2.2",
+    "slo_description": "relate S.H.M. with uniform circular motion;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.2.3",
+    "slo_description": "derive expression for instantaneous displacement, velocity and acceleration in terms of angular velocity (ω);"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.2.4",
+    "slo_description": "solve word problems related to the SLO # 7.2.3;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.2.5",
+    "slo_description": "analyse graphical representations of the variations of displacement, velocity and acceleration with time for simple harmonic motion;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.3.1",
+    "slo_description": "explain that the motion of a body under elastic restoring force is S.H.M.;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.3.2",
+    "slo_description": "derive an expression for the time period of a mass-spring system;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.3.3",
+    "slo_description": "solve word problems using the expression for the time period of a mass-spring system;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.4.1",
+    "slo_description": "explain that the motion of a simple pendulum is S.H.M.;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.4.2",
+    "slo_description": "derive an expression for the time period of a simple pendulum;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.4.3",
+    "slo_description": "solve word problems using the expression for the time period of a simple pendulum;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.5.1",
+    "slo_description": "derive an expression to show that energy is conserved in mass-spring system executing S.H.M.;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.5.2",
+    "slo_description": "solve word problems related to given expression;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.5.3",
+    "slo_description": "analyse the interchange between kinetic and potential energy during simple harmonic motion;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.6.1",
+    "slo_description": "exemplify free and forced oscillation;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.7.1",
+    "slo_description": "define resonance;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.7.2",
+    "slo_description": "describe applications and consequences of resonance in real life;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.8.1",
+    "slo_description": "explain damped oscillation;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.8.2",
+    "slo_description": "list different applications of damped oscillation;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Oscillations",
+    "slo_code": "7.8.3",
+    "slo_description": "illustrate displacement-time graphs to show light, critical and heavy damping."
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.1.1",
+    "slo_description": "define progressive waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.1.2",
+    "slo_description": "explain energy transfer through a progressive wave;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.1.3",
+    "slo_description": "solve word problems using intensity = power/ area and intensity ∝ (amplitude)² for a progressive wave;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.1.4",
+    "slo_description": "solve word problems using V = f λ;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.2.1",
+    "slo_description": "differentiate between transverse and longitudinal waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.2.2",
+    "slo_description": "analyse graphical representations of transverse and longitudinal waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.3.1",
+    "slo_description": "state the principle of superposition of two waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.3.2",
+    "slo_description": "describe the phenomenon of interference of sound waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.3.3",
+    "slo_description": "calculate the phase difference between two waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.3.4",
+    "slo_description": "explain the formation of beats using diagrams;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.4.1",
+    "slo_description": "define the terms nodes and antinodes;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.4.2",
+    "slo_description": "describe the formation of stationary waves in a string and air column;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.4.3",
+    "slo_description": "solve word problems related to stationary waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.5.1",
+    "slo_description": "describe Doppler’s effect;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.5.2",
+    "slo_description": "derive the relation between the original frequency of source of sound and the apparent frequency detected by the listener in following conditions: a. when the source is at rest and the listener is moving towards or away from the source, b. when the listener is at rest and the source is moving towards or away from the listener, c. when both source and listener are moving towards each other, d. when both source and listener are moving away from each other;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.5.3",
+    "slo_description": "solve word problems using the above relations mentioned in the SLO # 8.5.2;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.5.4",
+    "slo_description": "explain the application of Doppler’s effect in electromagnetic waves;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.5.5",
+    "slo_description": "apply Doppler’s effect to understand the working of radar, sonar, satellites and red and blue shifts;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Waves",
+    "slo_code": "8.6.1",
+    "slo_description": "use of waves in modern world for: a. medical purposes, b. digital transmission, c. storage of information, d. monitoring earthquake and tsunami."
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.1.1",
+    "slo_description": "discuss different points of view about nature of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.1.2",
+    "slo_description": "discuss the concept of wave-front;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.1.3",
+    "slo_description": "describe Huygen’s principle;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.1",
+    "slo_description": "define coherent and monochromatic sources of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.2",
+    "slo_description": "define interference of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.3",
+    "slo_description": "state conditions necessary for the interference of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.4",
+    "slo_description": "explain Young’s double slit experiment;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.5",
+    "slo_description": "derive relation for fringe spacing;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.2.6",
+    "slo_description": "solve word problems related to the fringe spacing;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.3.1",
+    "slo_description": "describe the construction and working of Michelson’s interferometer;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.3.2",
+    "slo_description": "describe qualitatively about gravitational waves;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.3.3",
+    "slo_description": "state that a gravitational wave passes a body of mass creates a distortion in spacetime;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.3.4",
+    "slo_description": "describe the use of interferometers in detecting gravitational waves;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.4.1",
+    "slo_description": "define diffraction of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.4.2",
+    "slo_description": "describe diffraction of light by diffraction grating;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.4.3",
+    "slo_description": "describe diffraction in a narrow slit;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.4.4",
+    "slo_description": "solve word problems related to diffraction of light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.5.1",
+    "slo_description": "state Bragg’s law;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.5.2",
+    "slo_description": "describe diffraction of X-rays through crystals;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.5.3",
+    "slo_description": "derive the equation 2 d sin θ = m λ;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.5.4",
+    "slo_description": "solve word problems related to the given equation;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.1",
+    "slo_description": "describe unpolarised and polarised light;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.2",
+    "slo_description": "explain polarisation with reference to transverse waves;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.3",
+    "slo_description": "explain polarisation by reflection;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.4",
+    "slo_description": "explain polarisation by a polaroid;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.5",
+    "slo_description": "state Malus’s law;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.6",
+    "slo_description": "solve word problems related to the Malus’s law;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Physical Optics",
+    "slo_code": "9.6.7",
+    "slo_description": "describe the applications of polarisation in daily life."
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.1.1",
+    "slo_description": "distinguish between heat and temperature;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.1.2",
+    "slo_description": "describe heat as a form of transit energy;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.1.3",
+    "slo_description": "identify that regions of equal temperature are in thermal equilibrium;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.1.4",
+    "slo_description": "investigate to provide evidence for the transfer of thermal energy between two bodies at different temperatures in a closed system;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.2.1",
+    "slo_description": "state Boyle’s law and Charles’s law;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.2.2",
+    "slo_description": "describe that a gas obeying PV ∝ T is an ideal gas;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.3.1",
+    "slo_description": "state basic postulates of kinetic molecular theory of gases;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.3.2",
+    "slo_description": "derive relation PV = ⅓ Nm <v²>;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.3.3",
+    "slo_description": "calculate the root-mean-square speed of an ideal gas;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.3.4",
+    "slo_description": "derive the formula for the average translational kinetic energy of a gas;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.3.5",
+    "slo_description": "solve word problems related to given average translational kinetic energy of a gas;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.4.1",
+    "slo_description": "describe internal energy of an ideal gas as the sum of their kinetic energy of molecules only;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.4.2",
+    "slo_description": "explain that internal energy is function of ‘state’ and is independent of paths;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.4.3",
+    "slo_description": "explain work done in thermodynamics;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.4.4",
+    "slo_description": "differentiate between the work done by a gas and the work done on a gas;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.5.1",
+    "slo_description": "explain the first law of thermodynamics;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.5.2",
+    "slo_description": "apply the first law of thermodynamics in: a. isothermal, b. adiabatic, c. isobaric, d. isochoric processes;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.5.3",
+    "slo_description": "calculate the following on the basis of the first law of thermodynamics: a. change in internal energy, b. work done, c. change in heat;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.6.1",
+    "slo_description": "define the terms: a. specific heat, b. molar specific heat;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.6.2",
+    "slo_description": "explain Cp > Cv;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.6.3",
+    "slo_description": "show that Cp − Cv = R by using first law of thermodynamics;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.7.1",
+    "slo_description": "describe the concept of reversible and irreversible processes;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.8.1",
+    "slo_description": "explain the second law of thermodynamics using schematic diagram;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.9.1",
+    "slo_description": "describe heat engine with reference to the second law of thermodynamics;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.9.2",
+    "slo_description": "explain the working principle of Carnot engine and its four processes with pressure-volume (PV) diagram;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.9.3",
+    "slo_description": "derive the formula for efficiency of Carnot engine;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.9.4",
+    "slo_description": "solve word problems related to efficiency of Carnot engine;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.9.5",
+    "slo_description": "design an energy efficient device for daily life use;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.10.1",
+    "slo_description": "describe refrigerator as a reverse of heat engine;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.10.2",
+    "slo_description": "derive expression for the coefficient of performance of a refrigerator;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.11.1",
+    "slo_description": "explain ‘entropy’;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.11.2",
+    "slo_description": "describe positive and negative entropy;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.11.3",
+    "slo_description": "explain that increase in entropy is the evidence of increase in temperature of a system;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.11.4",
+    "slo_description": "explain that energy is degraded during all natural processes;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Thermodynamics",
+    "slo_code": "10.11.5",
+    "slo_description": "explain environmental crisis as an entropy crisis."
+  }
+]
