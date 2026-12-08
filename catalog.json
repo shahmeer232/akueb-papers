@@ -6,6 +6,15 @@
     "title": "Mathematics 1st Year (2008-2026)",
     "url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/mathematic26.json",
     "slos_url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/math_26_slos.json",
-    "version": 13
+    "version": 10
+  },
+  {
+    "id": "physics_11",
+    "class": "11",
+    "subject": "Physics",
+    "title": "Physics 1st Year (2018-2026)",
+    "url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/physics_11_all_papers.json",
+    "slos_url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/physics_11_slos.json",
+    "version": 1
   }
 ]
