@@ -1,0 +1,782 @@
+[
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.1.1",
+    "slo_description": "differentiate between analog and digital signals;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.1.2",
+    "slo_description": "explain the binary data representation using binary pulses, i.e., 0/ low/ off and 1/ high/ on;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.1",
+    "slo_description": "define the following terms: a. digital logic, b. logic gates and logic circuits, c. truth table;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.2",
+    "slo_description": "explain the following logic gates in terms of the number of inputs and outputs using truth tables: a. AND, b. OR, c. NOT, d. NAND, e. NOR, f. Exclusive OR (XOR), g. Exclusive NOR (XNOR);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.3",
+    "slo_description": "identify logic gates from the truth table;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.4",
+    "slo_description": "explain the uses of logic gates in digital devices;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.5",
+    "slo_description": "represent the logic circuits in the form of a truth table;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.6",
+    "slo_description": "explain the following Boolean identities: a. Identity Law, b. Distributive Law, c. Associative Law, d. Commutative Law, e. Inverse (Complement) Law, f. De Morgan’s Theorem, g. Absorption Law;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.2.7",
+    "slo_description": "construct a logic circuit for a given real-life problem;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.3.1",
+    "slo_description": "simplify two-variable and three-variable Boolean functions using Karnaugh map;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.3.2",
+    "slo_description": "convert the given algebraic expression into its Sum of Products (SOP) and Product of Sums (POS) forms;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.4.1",
+    "slo_description": "explain Software Development Life Cycle (SDLC) and its different phases;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.4.2",
+    "slo_description": "compare the phases, advantages and disadvantages of the following software development models: a. waterfall model, b. agile model;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.5.1",
+    "slo_description": "define network topology;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.5.2",
+    "slo_description": "explain the following network topologies with diagrams: a. bus, b. ring, c. star, d. tree, e. mesh, f. hybrid;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.5.3",
+    "slo_description": "explain the advantages, disadvantages and applications of network topologies mentioned in SLO # 1.5.2;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.5.4",
+    "slo_description": "compare scalability and reliability of network topologies;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.6.1",
+    "slo_description": "explain cloud computing, its characteristics, and impact on modern IT infrastructure;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.6.2",
+    "slo_description": "explain the following cloud computing service models with examples: a. Software as a Service (SaaS), b. Platform as a Service (PaaS), c. Infrastructure as a Service (IaaS);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.6.3",
+    "slo_description": "explain the following cloud computing types: a. public cloud, b. private cloud, c. community cloud, d. hybrid cloud;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.7.1",
+    "slo_description": "describe cybersecurity and its importance;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.7.2",
+    "slo_description": "explain the following cybersecurity fundamentals: a. confidentiality, b. integrity, c. availability;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.8.1",
+    "slo_description": "explain the following cybersecurity threats and their impact: a. malware, b. phishing, c. pharming, d. Denial of Service (DoS), e. Distributed Denial of Service (DDoS), f. ransomware;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.8.2",
+    "slo_description": "recommend effective measures to safeguard against cybersecurity threats to enhance digital security;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.8.3",
+    "slo_description": "design a multi-layered security strategy for a given situation that integrates preventive, detective, and corrective measures to mitigate the risks associated with DoS, DDoS, and ransomware attacks;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.8.4",
+    "slo_description": "create a cybersecurity awareness campaign highlighting common threats and effective prevention methods for your community;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.9.1",
+    "slo_description": "describe encryption and its importance;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.9.2",
+    "slo_description": "relate the terms cryptography and encryption;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.9.3",
+    "slo_description": "compare the following types of encryption techniques in terms of speed, key management, and use cases: a. symmetric, b. asymmetric;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Computing Systems",
+    "slo_code": "1.9.4",
+    "slo_description": "explain the advantages and disadvantages of symmetric and asymmetric encryption."
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Computational Thinking and Algorithm",
+    "slo_code": "2.1.1",
+    "slo_description": "define the term computational thinking;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Computational Thinking and Algorithm",
+    "slo_code": "2.1.2",
+    "slo_description": "describe different steps of computational thinking;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Computational Thinking and Algorithm",
+    "slo_code": "2.1.3",
+    "slo_description": "explain the following computational artefacts of software development process: a. computational solution design, b. planning and development of computational artefacts, c. testing computational artefacts;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Computational Thinking and Algorithm",
+    "slo_code": "2.2.1",
+    "slo_description": "apply basic computational algorithms to perform the following operations in programming: a. arithmetic, relational, and logical computations, b. conditional (selection) statements, c. iterative (loop-based) processes, d. sorting techniques (insertion sort, bubble sort), e. searching techniques (binary search, linear search)."
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.1",
+    "slo_description": "define program and programming language;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.2",
+    "slo_description": "differentiate between program syntax and program semantics;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.3",
+    "slo_description": "explain the following types of programming languages: a. low-level languages: I. machine language, II. assembly language, b. high-level languages: I. procedural language, II. structured language, III. object-oriented language;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.4",
+    "slo_description": "explain the functions of an/a assembler, compiler, and interpreter;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.5",
+    "slo_description": "explain the Python language and its applications;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.6",
+    "slo_description": "explain the Python Integrated Development Environment (IDE);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.7",
+    "slo_description": "describe comments in Python programming;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.1.8",
+    "slo_description": "write a Python program using single-line and multiple-line comments;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.2.1",
+    "slo_description": "define turtle graphics;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.2.2",
+    "slo_description": "use turtle library in Python program;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.2.3",
+    "slo_description": "draw different shapes using the following functions: a. Movement: get screen( ), right( ) / rt( ), left( )/ lt( ), forward( )/ fd( ), backward( )/ bk( ), b. Screen Functions: clear( ), reset( ), stamp( ), clearstamp( ), bgcolor( ), title( ), c. Changing Turtle Attributes: shapesize( ), pensize( ), fillcolor( ), pencolor( ), color( ), shape( ), speed( ), begin_fill( )….end_fill(), penup( ), pendown( ), d. Preset Shapes: circle( ), dot( );"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.3.1",
+    "slo_description": "describe the purpose of libraries;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.3.2",
+    "slo_description": "write the syntax of installing a library in Python language;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.3.3",
+    "slo_description": "write a Python program that imports the datetime module and uses the following arguments: a. %A, b. %B, c. %C, d. %D, e. %H, f. %I, g. %S, h. %Y;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.4.1",
+    "slo_description": "define the following basic data types in Python programming: a. char, b. str, c. int, d. float, e. bool;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.4.2",
+    "slo_description": "differentiate between variable and constant;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.4.3",
+    "slo_description": "differentiate between local and global variables;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.4.4",
+    "slo_description": "write valid variable names based on the variable naming rules;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.4.5",
+    "slo_description": "write a Python program to a. utilise different data types, b. demonstrate implicit and explicit type casting of variables;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.5.1",
+    "slo_description": "describe the purpose of using eval( ) in Python;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.5.2",
+    "slo_description": "write a Python program to use the eval( ) function;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.5.3",
+    "slo_description": "write a program to display a message and the value of the variable using the print( ) statement;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.5.4",
+    "slo_description": "write a program for taking input during the execution of a program using the input( ) statement;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.6.1",
+    "slo_description": "differentiate between operator and operand;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.6.2",
+    "slo_description": "describe the following types of operators: a. assignment operator, b. membership operators, c. arithmetic operators, d. bitwise operators, e. comparison (relational) operators, f. logical operators;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.6.3",
+    "slo_description": "write a Python program using the following operators; a. arithmetic operators, b. bitwise operators, c. comparison (relational) operators, d. logical operators;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.7.1",
+    "slo_description": "describe if, if-else, and elif statements;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.7.2",
+    "slo_description": "write a Python program using the following statements: a. if, b. if-else, c. if-elif-else, d. nested if, e. pass;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.8.1",
+    "slo_description": "describe loop and its types in Python programming;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.8.2",
+    "slo_description": "describe the structure of for and while loop;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.8.3",
+    "slo_description": "write a Python program using the following loops: a. for, b. while, c. nested for;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.8.4",
+    "slo_description": "describe the break, continue, and exit statements in Python;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.8.5",
+    "slo_description": "write a Python program using the following statements: a. break, b. continue, c. exit( ) function;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.1",
+    "slo_description": "describe the importance of debugging;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.2",
+    "slo_description": "explain different types of bugs (errors) in Python code;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.3",
+    "slo_description": "explain the process of finding bugs using an Integrated Development Environment (IDE);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.4",
+    "slo_description": "explain breakpoints to pause execution;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.5",
+    "slo_description": "apply the process of debugging using the print statement and assert keyword in Python;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Programming Fundamentals (Python)",
+    "slo_code": "3.9.6",
+    "slo_description": "apply the process of identifying and resolving bugs using the Python debugger (pdb)."
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.1.1",
+    "slo_description": "define the following terms: a. statistics, b. statistical modeling;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.1.2",
+    "slo_description": "explain the following statistical modeling techniques (supervised and unsupervised): a. regression, b. classification, c. k-means clustering;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.1.3",
+    "slo_description": "analyse the process of developing a statistical model in the context of data analysis;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.1.4",
+    "slo_description": "evaluate the effectiveness of statistical modeling in solving real-world problems in the fields of healthcare and finance;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.2.1",
+    "slo_description": "define the following terms: a. correlation, b. causation, c. population, d. parameters, e. random sample;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.2.2",
+    "slo_description": "differentiate between observational studies and experimental studies in data science;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.2.3",
+    "slo_description": "describe the principles of experimental design flow;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.2.4",
+    "slo_description": "explain the steps involved in the experimental design flow;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.3.1",
+    "slo_description": "explain the data collection methods and its types;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Data and Analysis",
+    "slo_code": "4.3.2",
+    "slo_description": "analyse the role of data science in addressing real-world problems, supported by practical examples."
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.1.1",
+    "slo_description": "describe Internet of Things (IoT) and its importance in connecting physical devices;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.1.2",
+    "slo_description": "explain the following components of an IoT system: a. sensors, b. processors, c. connectivity, d. user interface;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.1.3",
+    "slo_description": "examine IoT’s role in improving operations and addressing real-world challenges in manufacturing, agriculture, and healthcare sectors;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.2.1",
+    "slo_description": "describe key technologies that enable Internet of Things (IoT);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.2.2",
+    "slo_description": "describe big data analytics (BDA) and its applications in different fields;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.2.3",
+    "slo_description": "describe communication protocols that facilitate data exchange between Internet of Things (IoT) devices;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.2.4",
+    "slo_description": "explain embedded systems and their application;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.2.5",
+    "slo_description": "explain Wireless Sensor Networks (WSN) and their applications in the Internet of Things (IoT);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.3.1",
+    "slo_description": "define blockchain technology;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.3.2",
+    "slo_description": "list the technologies that enable blockchain;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.3.3",
+    "slo_description": "explain blockchain networks and the following types: a. public blockchain network, b. private blockchain network, c. permissioned blockchain network, d. consortium blockchain network;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.3.4",
+    "slo_description": "explain the integration of blockchain and IoT;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.4.1",
+    "slo_description": "describe the stakeholders involved in an Artificial Intelligence (AI) system;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Applications of Computer Science",
+    "slo_code": "5.4.2",
+    "slo_description": "evaluate the benefits and challenges of Artificial Intelligence (AI) in healthcare, education, and industry."
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.1.1",
+    "slo_description": "define the following types of information sources: a. books, b. articles, c. websites;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.1.2",
+    "slo_description": "explain reliable and unreliable sources of information;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.1.3",
+    "slo_description": "explain the use of search engines and databases to find reliable information;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.1.4",
+    "slo_description": "discuss the responsible and critical use of social media to access and share information;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.2.1",
+    "slo_description": "define privacy and security;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.2.2",
+    "slo_description": "describe the importance of protecting personal information online;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.2.3",
+    "slo_description": "suggest strategies for safeguarding personal data while accessing information sources;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.2.4",
+    "slo_description": "evaluate the impact of data breaches and the misuse of information on individuals, organisations, and society;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.3.1",
+    "slo_description": "explain the ethical use of information and intellectual property;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.3.2",
+    "slo_description": "explain the consequences of misinformation and unethical information practices;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.3.3",
+    "slo_description": "discuss real-world cases that involve ethical dilemmas related to the use of information and their effects on individuals, organisations, and society;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.4.1",
+    "slo_description": "define the term ‘connectivity’ in the context of computing;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.4.2",
+    "slo_description": "describe the following components involved in achieving connectivity: a. devices, b. networks, c. protocols, d. internet;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.4.3",
+    "slo_description": "describe the following communication technologies enabled by computing: a. social media platforms, b. email, c. instant messaging, d. video conferencing;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.5.1",
+    "slo_description": "explain the concept of green computing;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.5.2",
+    "slo_description": "analyse the positive and negative environmental impacts of connectivity in computing across fields such as cloud computing and smart devices;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.5.3",
+    "slo_description": "examine the environmental impact of data centres, considering factors such as energy consumption and e-waste;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.6.1",
+    "slo_description": "analyse the role of enhanced connectivity in facilitating global cultural exchange;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.6.2",
+    "slo_description": "discuss the preservation or loss of local cultures in the digital age;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Impacts of Computing",
+    "slo_code": "6.7.1",
+    "slo_description": "discuss the positive and negative impacts of digital connectivity on human behaviour and society, including work and employment."
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.1.1",
+    "slo_description": "describe digital literacy and its importance;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.1.2",
+    "slo_description": "explain the role of digital literacy in academic and everyday life;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.2.1",
+    "slo_description": "describe advanced search techniques and their importance;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.2.2",
+    "slo_description": "differentiate between basic and advanced searches;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.3.1",
+    "slo_description": "describe the following data collection methods: a. qualitative, b. quantitative;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.3.2",
+    "slo_description": "discuss the use of prototypes and simulations in data collection, including their purpose and advantages;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.3.3",
+    "slo_description": "design a data-collection plan using qualitative interviews by: a. formulating research questions, b. developing interview guides and protocols;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Digital Literacy",
+    "slo_code": "7.3.4",
+    "slo_description": "create surveys for quantitative data collection by: a. writing clear and unbiased survey questions, b. selecting appropriate survey platforms and tools."
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Entrepreneurship in the Digital Age",
+    "slo_code": "8.1.1",
+    "slo_description": "apply basic design principles to develop a low-fidelity prototype that addresses a specific user problem;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Entrepreneurship in the Digital Age",
+    "slo_code": "8.1.2",
+    "slo_description": "illustrate the user journey and key features of the prototype using visual tools such as sketches or storyboards;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Entrepreneurship in the Digital Age",
+    "slo_code": "8.1.3",
+    "slo_description": "determine improvements in the prototype based on user testing and feedback;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Entrepreneurship in the Digital Age",
+    "slo_code": "8.1.4",
+    "slo_description": "analyse test results to identify whether the prototype meets user needs or validates a business assumption;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Entrepreneurship in the Digital Age",
+    "slo_code": "8.1.5",
+    "slo_description": "evaluate the effectiveness of the final prototype in addressing user needs and suggest future improvements."
+  }
+]
