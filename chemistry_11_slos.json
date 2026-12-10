@@ -1,0 +1,1154 @@
+[
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.1.1",
+    "slo_description": "compare the fields of STEAM, i.e., ‘science’, ‘technology’, ‘engineering’, ‘arts’ and ‘mathematics’ by giving examples from the physical sciences."
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.2.1",
+    "slo_description": "explain the significance of stoichiometry in the following areas: a. pharmaceuticals, b. food and beverage industries;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.3.1",
+    "slo_description": "relate the concept of mole with Avogadro’s number;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.3.2",
+    "slo_description": "apply the rules for rounding a number to a given number of significant figures to solve stoichiometric problems;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.3.3",
+    "slo_description": "calculate the number of following chemical species/ particles: a. atoms, b. molecules, c. moles, d. ions, e. protons, f. neutrons, g. electrons;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.4.1",
+    "slo_description": "calculate, using a balanced chemical equation, the a. interacting moles, b. representative particles, c. masses and volume of gases at STP (22.4 L) and RTP (24 L);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.4.2",
+    "slo_description": "solve problems based on stoichiometric relationships using mole ratios as conversion factor (up to 3 significant figures);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.5.1",
+    "slo_description": "calculate the percentage (by mass) of: a. elements in compounds, b. water of crystallisation in hydrated salts;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.5.2",
+    "slo_description": "calculate empirical and molecular formulae of compounds;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.6.1",
+    "slo_description": "deduce the limiting reagent in chemical reactions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.6.2",
+    "slo_description": "calculate the maximum amount of product produced and the amount of any unreacted excess reagent, using the concept of the limiting reagent in a chemical reaction;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.7.1",
+    "slo_description": "distinguish among theoretical yield, actual yield and percentage yield;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Stoichiometry",
+    "slo_code": "1.7.2",
+    "slo_description": "calculate the percentage yield of a product in a chemical reaction."
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.1.1",
+    "slo_description": "explain the construction and working of the discharge tube with reference to the discovery of electron and proton;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.1.2",
+    "slo_description": "explain the properties of: a. cathode rays, b. positive/ anode/ canal rays;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.2.1",
+    "slo_description": "explain the relationship among energy, frequency, wavelength and wave number using Planck’s quantum theory;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.3.1",
+    "slo_description": "explain Bohr’s atomic theory and its defects;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.3.2",
+    "slo_description": "calculate the radius and energy of revolving electrons in orbits with reference to Bohr’s atomic theory;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.3.3",
+    "slo_description": "explain spectral lines of hydrogen atom;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.3.4",
+    "slo_description": "calculate wave numbers of photons of various spectral series with reference to Bohr’s atomic theory;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.4.1",
+    "slo_description": "explain the production and uses of X-rays;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.4.2",
+    "slo_description": "relate the X-ray frequency to the atomic number of different elements, with reference to Moseley’s experiment;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.4.3",
+    "slo_description": "state Moseley’s law and its significance;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.5.1",
+    "slo_description": "explain the concept of an orbital based on Heisenberg’s uncertainty principle;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.5.2",
+    "slo_description": "compare orbit and orbital;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.5.3",
+    "slo_description": "describe the principal quantum number, Azimuthal quantum number, magnetic quantum number and spin quantum number;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.5.4",
+    "slo_description": "draw the shapes of degenerate orbitals (p and d);"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.5.5",
+    "slo_description": "deduce the position and distribution of electrons using the concept of quantum numbers;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.6.1",
+    "slo_description": "explain the dual nature of an electron with reference to de-Broglie equation;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.7.1",
+    "slo_description": "explain the variation in successive ionisation energies of an element;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.7.2",
+    "slo_description": "deduce the electronic configuration and position of representative elements using successive ionisation energy data;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.8.1",
+    "slo_description": "describe the rules of electronic configuration, i.e., Aufbau principle, Hund’s rule, Pauli’s exclusion principle;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.8.2",
+    "slo_description": "explain the electronic configurations in terms of electron’s energy and inter-electron repulsion;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.8.3",
+    "slo_description": "determine electronic configuration of elements based on Aufbau principle, Hund’s rule and Pauli’s exclusion principle;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Atomic Structure",
+    "slo_code": "2.8.4",
+    "slo_description": "explain the properties of silicon, including its electronic configuration, energy band gap, and doping ability, that make it suitable for use as a semiconductor in electronic devices."
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.1",
+    "slo_description": "relate bond energy, bond strength, and bond length to the stability of chemical bonds in molecules;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.2",
+    "slo_description": "compare the reactivity of covalent molecules using bond length and bond energy values;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.3",
+    "slo_description": "define the term ‘electronegativity’;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.4",
+    "slo_description": "explain the factors influencing the electronegativities of elements in terms of nuclear charge, atomic radius and shielding effect;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.5",
+    "slo_description": "explain the change in bond length of heteronuclear molecules due to the difference in electronegativity values of bonded atoms;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.1.6",
+    "slo_description": "predict the nature of bonding based on the electronegativity difference of bonded atoms using Linus Pauling scale;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.2.1",
+    "slo_description": "explain the ionic character of covalent bond;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.2.2",
+    "slo_description": "explain the solubility of ionic and covalent compounds on the basis of the nature of bonding;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.2.3",
+    "slo_description": "explain the chemical properties of ionic and covalent compounds;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.2.4",
+    "slo_description": "compare the directional and non-directional nature of ionic and covalent bonds;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.3.1",
+    "slo_description": "explain valence shell electron pair repulsion (VSEPR) theory;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.3.2",
+    "slo_description": "illustrate the shapes and bond angles of simple covalent molecules and ions using VSEPR theory;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.3.3",
+    "slo_description": "explain the expanded octets in polyatomic ions, for example, sulphate and nitrate;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.1",
+    "slo_description": "explain valence bond theory (VBT);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.2",
+    "slo_description": "explain the formation and characteristics of sigma (σ) and pi (π) bonds;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.3",
+    "slo_description": "explain hybridisation and its types;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.4",
+    "slo_description": "illustrate the shapes of simple molecules using the concept of orbital hybridisation (sp, sp², sp³);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.5",
+    "slo_description": "explain molecular orbital theory (MOT);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.4.6",
+    "slo_description": "deduce the electronic configuration, bond order and magnetic properties of homonuclear diatomic molecules with the help of MOT;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.5.1",
+    "slo_description": "exemplify dipole moment;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "Theories of Covalent Bonding and Shape of Molecules",
+    "slo_code": "3.5.2",
+    "slo_description": "predict the molecular polarity from the shapes of molecules."
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.1.1",
+    "slo_description": "compare the following physical properties of gases, liquids and solids with reference to kinetic molecular theory: a. diffusion, b. compression, c. expansion, d. motion of molecules, e. intermolecular forces, f. kinetic energy;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.1",
+    "slo_description": "explain the following gas laws: a. Dalton’s law of partial pressure, b. Graham’s law of diffusion/ effusion;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.2",
+    "slo_description": "explain Boyle’s law, Charles’s law and Avogadro’s law;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.3",
+    "slo_description": "derive ideal gas equation using Boyle’s, Charles’s and Avogadro’s law;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.4",
+    "slo_description": "calculate the values of ideal gas constant if a. pressure is measured in atm and volume in dm³, b. pressure is measured in mm of Hg or torr and volume in cm³, c. pressure is measured in Nm⁻² and volume in m³;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.5",
+    "slo_description": "calculate mass, pressure, volume, temperature and density of a gas using the ideal gas equation;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.6",
+    "slo_description": "calculate the molar mass of a gas from density measurement of gases at STP;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.2.7",
+    "slo_description": "explain the deviation of gases from their ideal behaviour;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.3.1",
+    "slo_description": "describe the types of intermolecular forces;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.3.2",
+    "slo_description": "compare the strength and applications of Van der Waals forces (London dispersion forces and dipole-dipole interactions) and hydrogen bonding;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.3.3",
+    "slo_description": "explain the following physical properties of liquids: a. evaporation, b. vapour pressure, c. boiling point, d. viscosity, e. surface tension;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.3.4",
+    "slo_description": "analyse the anomalous behaviour of H₂O (ice and water) using the concept of hydrogen bonding, including the following specific properties: a. surface tension, b. specific heat, c. vapour pressure, d. heat of vaporisation, e. melting and boiling points, f. density of solid ice compared with liquid water;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.3.5",
+    "slo_description": "compare the volatility of different liquids at the same temperature based on intermolecular forces;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.4.1",
+    "slo_description": "define the following terms: a. molar heat of fusion, b. heat of vaporisation, c. molar heat of sublimation;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.4.2",
+    "slo_description": "explain the importance of the heat of fusion in studying glaciers and ice sheets, particularly in the context of polar ice caps;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.5.1",
+    "slo_description": "describe the formation of liquid crystals;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.5.2",
+    "slo_description": "differentiate liquid crystals from pure liquids and crystalline solids;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.5.3",
+    "slo_description": "explain the various applications of liquid crystals, including temperature sensors, thermometers, skin thermography, electrical circuits, chromatographic separations, calculator screens and display screens;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.6.1",
+    "slo_description": "explain the following characteristics of crystalline solids: a. symmetry, b. melting point, c. anisotropy, d. cleavage plane, e. crystal growth, f. geometrical shape, g. habit of crystals;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.6.2",
+    "slo_description": "distinguish between crystalline and amorphous solids;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.6.3",
+    "slo_description": "differentiate between isomorphism and polymorphism;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.6.4",
+    "slo_description": "relate polymorphism with allotropy;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.6.5",
+    "slo_description": "exemplify transition temperature;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.7.1",
+    "slo_description": "differentiate among the following types of crystalline solids: a. ionic, b. molecular, c. metallic, d. covalent;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "States of Matter: Gases, Liquids and Solids",
+    "slo_code": "4.7.2",
+    "slo_description": "exemplify the use of crystalline and amorphous solids in daily life."
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.1",
+    "slo_description": "describe ‘dynamic equilibrium’ in terms of reversible reaction;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.2",
+    "slo_description": "explain the necessary conditions for equilibrium and the ways through which equilibrium can be recognised;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.3",
+    "slo_description": "explain dynamic equilibrium between different physical states of matter;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.4",
+    "slo_description": "differentiate between microscopic and macroscopic events in a reversible reaction with examples;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.5",
+    "slo_description": "determine the equilibrium constant expression (Kc) for the given reactions;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.6",
+    "slo_description": "calculate the equilibrium constant expression in terms of concentration, partial pressure, number of moles and mole fraction;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.7",
+    "slo_description": "determine expression for reaction quotient of given reactions;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.8",
+    "slo_description": "predict the direction of a reaction by relating equilibrium constant with the ratio between concentration of products and reactants;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.1.9",
+    "slo_description": "predict the extent of chemical reaction from the given value of Kc;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.2.1",
+    "slo_description": "explain Le-Chatelier’s principle;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.2.2",
+    "slo_description": "deduce the effect of catalyst, temperature, pressure, volume and concentration on the equilibrium state and yield of industrial products using Le-Chatelier’s principle;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.1",
+    "slo_description": "describe the term ‘solubility product’;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.2",
+    "slo_description": "distinguish between solubility and solubility product;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.3",
+    "slo_description": "determine the solubility product (Ksp) expression for the given reactions;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.4",
+    "slo_description": "determine the solubility product (Ksp) from the given solubility of compounds;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.5",
+    "slo_description": "calculate the concentration of ions present in slightly soluble salts;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.6",
+    "slo_description": "describe the term ‘common ion effect’;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Chemical Equilibrium",
+    "slo_code": "5.3.7",
+    "slo_description": "analyse the impact of common ions on the solubility of substances in a solution."
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.1.1",
+    "slo_description": "compare Arrhenius and Brønsted-Lowry’s concept of acids and bases;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.1.2",
+    "slo_description": "explain amphoteric compounds;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.1.3",
+    "slo_description": "explain the significance of acid-base reactions in daily life (food preservation, allergic reactions, gastric acidity, curdling of milk);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.1.4",
+    "slo_description": "calculate molarity, molality and strength of sample solutions based on acid-base titration;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.1.5",
+    "slo_description": "determine suitable indicators for acid-base titrations based on the given data;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.2.1",
+    "slo_description": "define the terms ‘conjugate acid’ and ‘conjugate base’;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.2.2",
+    "slo_description": "identify conjugate acid-base pairs in the given reaction;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.2.3",
+    "slo_description": "compare the strength of conjugate acids and bases;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.1",
+    "slo_description": "derive the ionisation constant of water (Kw);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.2",
+    "slo_description": "calculate the pH and pOH of solutions by using the given hydrogen or hydroxide ion concentration;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.3",
+    "slo_description": "compare the strength of acids and bases using pH and pOH;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.4",
+    "slo_description": "derive the ionisation constants of an acid (Ka) and a base (Kb);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.5",
+    "slo_description": "determine the relationship between Ka and Kb;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.6",
+    "slo_description": "calculate the H₃O⁺ concentration using the given Ka and molar concentration of the weak acid;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.3.7",
+    "slo_description": "explain the ‘levelling effect’ with reference to the strength of acids;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.4.1",
+    "slo_description": "explain ‘Lewis acids’ and ‘Lewis bases’;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.4.2",
+    "slo_description": "classify compounds as Lewis acids or bases;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.5.1",
+    "slo_description": "describe ‘buffer solution’;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.5.2",
+    "slo_description": "explain the significance of buffers to maintain the pH of solutions using chemical equations, including the role of HCO₃⁻ in controlling pH in the blood;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.5.3",
+    "slo_description": "illustrate the preparation of different types of buffer;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.5.4",
+    "slo_description": "calculate the pH of buffer solutions using Henderson Hasselbalch equation;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.6.1",
+    "slo_description": "define the following terms: a. hydrolysis, b. hydration;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.6.2",
+    "slo_description": "explain the types of salts on the basis of hydrolysis;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Acids, Bases and Salts",
+    "slo_code": "6.6.3",
+    "slo_description": "differentiate between hydrolysis and hydration;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.1",
+    "slo_description": "describe the terms: a. chemical kinetics, b. rate of reaction, c. rate law, d. order of reaction, e. rate constant, f. rate-determining step;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.2",
+    "slo_description": "explain the significance of the rate-determining step on the overall rate of a multistep reaction;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.3",
+    "slo_description": "determine the rate law for the given reactions;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.4",
+    "slo_description": "calculate the initial rate using concentration data for given reactions;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.5",
+    "slo_description": "deduce the rate of reaction and order of reaction using the method of initial rates;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.1.6",
+    "slo_description": "determine the rate constant using the method of initial rates and the half-life method;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.2.1",
+    "slo_description": "relate activation energy and activated complex to the rate of reaction;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.2.2",
+    "slo_description": "describe collision theory;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.2.3",
+    "slo_description": "discuss the effect of concentration, temperature and surface area on the rate of reaction using collision theory;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.2.4",
+    "slo_description": "interpret the effect of temperature change on the rate constant and the rate of a reaction using the Boltzmann distribution curve;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.3.1",
+    "slo_description": "explain homogeneous and heterogeneous catalysis;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Chemical Kinetics",
+    "slo_code": "7.3.2",
+    "slo_description": "illustrate the effect of a catalyst on the rate of a reaction using a labelled energy diagram showing the activation energy and the influence of the catalyst."
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.1.1",
+    "slo_description": "compare the properties of colloids, suspensions and solutions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.1.2",
+    "slo_description": "explain the types of colloids;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.1.3",
+    "slo_description": "classify substances as solutions, colloids or suspensions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.2.1",
+    "slo_description": "solve problems involving different concentration units of solutions: a. percentage composition, b. molarity, c. molality, d. mole fraction, e. parts per million (ppm), f. parts per billion (ppb), g. parts per trillion (ppt);"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.3.1",
+    "slo_description": "differentiate between hydrophobic and hydrophilic molecules;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.3.2",
+    "slo_description": "predict the nature of solutions in the liquid phase as miscible, immiscible and partially miscible;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.3.3",
+    "slo_description": "interpret the effect of temperature on solubility using a graph;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.4.1",
+    "slo_description": "explain Raoult’s law and its role in the vapour pressures of ideal solutions;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.4.2",
+    "slo_description": "illustrate vapour pressure variations of ideal solutions as composition changes using a graph based on Raoult’s law;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.4.3",
+    "slo_description": "illustrate deviations from Raoult’s law in non-ideal solutions using a graph;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.5.1",
+    "slo_description": "define the term ‘colligative properties’;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.5.2",
+    "slo_description": "explain the following colligative properties of liquids: a. lowering of vapour pressure, b. elevation of boiling point, c. depression of freezing point, d. osmotic pressure;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.5.3",
+    "slo_description": "calculate molar mass of a substance using ebullioscopic and cryoscopic methods;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.6.1",
+    "slo_description": "define the term ‘partition coefficient’ (Kpc);"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.6.2",
+    "slo_description": "explain the factors influencing the numerical value of a partition coefficient in relation to the polarities of the solute and the solvents used;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Solution and Colloids",
+    "slo_code": "8.6.3",
+    "slo_description": "calculate the partition coefficient of a system where the solute is present in the same physical state in the two solvents;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.1.1",
+    "slo_description": "define the following terms: a. thermodynamics, b. system, c. surrounding, d. state function, e. heat, f. internal energy, g. work, h. enthalpy;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.1.2",
+    "slo_description": "explain the energy transfer that occurs in breaking and making chemical bonds during a chemical reaction;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.1.3",
+    "slo_description": "interpret the reaction pathway diagram with respect to enthalpy change and activation energy;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.1.4",
+    "slo_description": "define the following terms: a. standard conditions, b. enthalpy change of reaction (∆H⁰r), c. enthalpy change of formation (∆H⁰f), d. enthalpy change of combustion (∆H⁰c), e. enthalpy change of neutralisation (∆H⁰neut), f. heat capacity, g. specific heat capacity, h. molar heat capacity;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.1.5",
+    "slo_description": "calculate the standard enthalpy change (∆H⁰) for the given reactions using bond energy values;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.2.1",
+    "slo_description": "explain the first law of thermodynamics with the help of daily life examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.2.2",
+    "slo_description": "relate the change in internal energy of the system with thermal energy at constant volume and pressure;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.2.3",
+    "slo_description": "calculate the change in internal energy and the work done by a system using the first law of thermodynamics;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.3.1",
+    "slo_description": "define the term ‘entropy’;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.3.2",
+    "slo_description": "explain the direction of entropy changes during various processes: changes in state, temperature variations, and reactions involving changes in the number of gaseous molecules;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.3.3",
+    "slo_description": "explain Gibbs free energy;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.3.4",
+    "slo_description": "solve problems related to the feasibility of reactions using Gibbs free energy;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.4.1",
+    "slo_description": "explain Hess’s law of heat summation;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.4.2",
+    "slo_description": "construct energy cycles by using Hess’s law for any given reactions;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.4.3",
+    "slo_description": "calculate the standard heat of formation and the heat of reaction using Hess’s law;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.5.1",
+    "slo_description": "explain the working of a calorimeter (glass and bomb calorimeter);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.5.2",
+    "slo_description": "calculate the heat of a reaction in a calorimeter using the given experimental data;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.6.1",
+    "slo_description": "define the following terms: a. enthalpy change of atomisation (∆H⁰at), b. enthalpy change of sublimation (∆H⁰sub), c. bond dissociation enthalpy (∆H⁰D), d. lattice energy (∆H⁰L), e. electron affinity (EA), f. ionisation energy (I);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.6.2",
+    "slo_description": "explain the reaction pathway diagram in terms of enthalpy changes of reactions (for ionic compounds involving up to divalent ions) using Born-Haber cycle;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.6.3",
+    "slo_description": "construct Born-Haber cycles for the given ionic solids (up to divalent cations and anions);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Chemical Energetics",
+    "slo_code": "9.6.4",
+    "slo_description": "calculate lattice energy and enthalpy of formation of ionic compounds from the given set of appropriate data."
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.1",
+    "slo_description": "define the following terms: a. reduction, b. oxidation, c. oxidation number, d. reducing agent, e. oxidising agent, f. disproportionation reaction;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.2",
+    "slo_description": "determine the oxidation number of an atom in a substance;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.3",
+    "slo_description": "deduce reducing and oxidising agents using the oxidation number change method;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.4",
+    "slo_description": "balance a chemical equation using the oxidation number change method;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.5",
+    "slo_description": "identify the oxidation and reduction half-reactions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.6",
+    "slo_description": "balance a chemical equation using the half-reaction method;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.7",
+    "slo_description": "solve problems based on oxidation-reduction titrations;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.1.8",
+    "slo_description": "discuss the use of redox reactions in daily life;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.2.1",
+    "slo_description": "explain the concept of the activity series of metals and its relation to the ease of oxidation and reduction;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.2.2",
+    "slo_description": "analyse the feasibility of redox reactions using the activity series;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.3.1",
+    "slo_description": "define the following terms: a. standard electrode potential, b. standard cell potential;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.3.2",
+    "slo_description": "explain Standard Hydrogen Electrode (SHE) and its application;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.3.3",
+    "slo_description": "determine the potential of an electrochemical cell using the given standard electrode potential values of species;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.1",
+    "slo_description": "explain Faraday’s first and second law of electrolysis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.2",
+    "slo_description": "explain the conversion of electrical energy into chemical energy in electrolytic cells;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.3",
+    "slo_description": "calculate the quantity of charge passed in an electrochemical cell during electrolysis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.4",
+    "slo_description": "calculate the mass or volume of a substance produced during electrolysis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.5",
+    "slo_description": "explain the Avogadro’s Constant by using the electrolytic method;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.6",
+    "slo_description": "explain the conversion from spontaneous, exothermic chemical processes to electrical energy using Galvanic cells;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Electrochemistry",
+    "slo_code": "10.4.7",
+    "slo_description": "explain chemical reactions occurring within lead storage batteries."
+  }
+]
