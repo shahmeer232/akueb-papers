@@ -43,5 +43,14 @@
     "url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/english_11_all_papers.json",
     "slos_url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/english_11_slos.json",
     "version": 1
+  },
+{
+    "id": "biology_11",
+    "class": "11",
+    "subject": "Biology",
+    "title": "Biology 1st Year (2018-2026)",
+    "url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/biology_11_all_papers.json",
+    "slos_url": "https://raw.githubusercontent.com/shahmeer232/akueb-papers/refs/heads/main/biology_11_slos.json",
+    "version": 1
   }
 ]
