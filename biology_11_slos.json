@@ -1,0 +1,2096 @@
+[
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.1.1",
+    "slo_description": "define molecular biology and biological molecules;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.1.2",
+    "slo_description": "differentiate between organic and inorganic compounds;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.1.3",
+    "slo_description": "differentiate between condensation (dehydration synthesis) and hydrolysis reactions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.2.1",
+    "slo_description": "describe properties of carbon, i.e., tetravalency, isomerism, and catenation;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.3.1",
+    "slo_description": "describe the polarity of water molecules that results in hydrogen bonding;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.3.2",
+    "slo_description": "discuss the properties of water that contribute to the sustainability of life on Earth, i.e., a. cohesion and adhesion, b. high specific heat, c. anomalous behaviour of water, d. high heat of vapourisation, e. hydrophobic exclusion, f. ionisation of water;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.1",
+    "slo_description": "define carbohydrates;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.2",
+    "slo_description": "classify carbohydrates as monosaccharides, disaccharides, oligosaccharides and polysaccharides with examples;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.3",
+    "slo_description": "compare the properties and roles of monosaccharides with their formulae;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.4",
+    "slo_description": "distinguish between D and L forms of glucose (stereoisomers) based on the spatial arrangement of hydroxyl (-OH) groups around their chiral carbons;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.5",
+    "slo_description": "illustrate the structure of α-D-glucose and β-D-glucose based on the position of the hydroxyl group at the anomeric carbon;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.6",
+    "slo_description": "illustrate the condensation (dehydration synthesis) and hydrolysis (breakdown) of disaccharides (sucrose, lactose and maltose) and polysaccharides (amylose, amylopectin, cellulose, starch and glycogen) by formation and breakage of glycosidic bonds;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.4.7",
+    "slo_description": "relate the structures of starch (amylose and amylopectin), glycogen and cellulose molecules to their functions in living organisms;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.5.1",
+    "slo_description": "define lipids;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.5.2",
+    "slo_description": "describe the properties of triglycerides (triacylglycerols), phospholipids, terpenoids (terpenes, carotenoids and steroids) and waxes with examples;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.5.3",
+    "slo_description": "differentiate between saturated and unsaturated fatty acids;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.5.4",
+    "slo_description": "illustrate the condensation and hydrolysis of a triglyceride molecule;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.5.5",
+    "slo_description": "illustrate the molecular structure of triglycerides, phospholipids, terpenoids (terpenes, carotenoids and steroids) and waxes;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.1",
+    "slo_description": "define proteins and amino acids;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.2",
+    "slo_description": "illustrate the structure of amino acids;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.3",
+    "slo_description": "explain that the amphoteric nature of amino acids enables them to function as buffers;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.4",
+    "slo_description": "illustrate the condensation (dehydration synthesis) and hydrolysis (breakdown) of peptide linkages;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.5",
+    "slo_description": "differentiate between: a. essential and non-essential amino acids, b. acidic and basic amino acids, c. polar and non-polar amino acids;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.6",
+    "slo_description": "describe the types of interaction that hold protein molecules in shape: a. hydrophobic interactions, b. hydrogen bonding, c. ionic bonding, d. covalent bonding (including disulfide bonds), e. Van der Waals forces;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.7",
+    "slo_description": "differentiate among levels of organisation of proteins, i.e., primary, secondary, tertiary and quaternary with examples;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.8",
+    "slo_description": "differentiate between fibrous and globular proteins with examples;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.9",
+    "slo_description": "relate the structure of haemoglobin (globular protein) and collagen (fibrous protein) to their functions;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.10",
+    "slo_description": "explain that change of amino acid sequence in a polypeptide chain leads to sickle cell anaemia;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.6.11",
+    "slo_description": "describe the functions of proteins in living organisms;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.1",
+    "slo_description": "define nucleic acid;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.2",
+    "slo_description": "illustrate the basic structure of a nucleotide and a nucleoside;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.3",
+    "slo_description": "analyse the structure of deoxyribonucleic acid (DNA) molecule as a double helix, including: a. the importance of complementary base pairing between the 5′ to 3′ strand and the 3′ to 5′ strand (antiparallel strands), b. differences in hydrogen bonding between C–G and A–T base pairs, c. linking of nucleotides by phosphodiester bonds, d. synthesis and breakdown of polynucleotides by the formation and breakage of phosphodiester bonds;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.4",
+    "slo_description": "classify nucleotides based on their sugar molecules and nitrogen bases;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.5",
+    "slo_description": "compare the structure and function of messenger RNA (mRNA), ribosomal RNA (rRNA) and transfer RNA (tRNA);"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.7.6",
+    "slo_description": "differentiate between DNA and RNA;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.8.1",
+    "slo_description": "define conjugated molecules;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.8.2",
+    "slo_description": "describe the functions of glycolipids, glycoproteins, lipoproteins and nucleoproteins with examples;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.1",
+    "slo_description": "define structural biology;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.2",
+    "slo_description": "explain the process of X-ray crystallography, including the generation of X-rays, crystal preparation, diffraction pattern collection and structure determination;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.3",
+    "slo_description": "describe the contribution of Rosalind Franklin’s in the discovery of the DNA double helix structure particularly through her X-ray diffraction images;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.4",
+    "slo_description": "define biological databases;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.5",
+    "slo_description": "describe the purpose of biological databases;"
+  },
+  {
+    "unit_number": 1,
+    "unit_name": "Biological Molecules",
+    "slo_code": "1.9.6",
+    "slo_description": "state different primary biological databases [(e.g., GenBank, UniProt, Protein Data Bank (PDB), Protein Information Resource (PIR))]."
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.1.1",
+    "slo_description": "describe the following terms: a. enzyme, b. apoenzyme, c. holoenzyme, d. active site, e. allosteric site;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.1.2",
+    "slo_description": "classify cofactors based on their characteristic features into prosthetic groups, essential ions or activators and coenzymes, with examples;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.1.3",
+    "slo_description": "analyse the effects of absence or deficiency of specific cofactors on enzyme function including common examples (i.e., Fe²⁺, Zn²⁺, Mg²⁺ and B-complex vitamins);"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.2.1",
+    "slo_description": "analyse the mode of action of enzymes in terms of: a. an active site, b. enzyme–substrate complex, c. lowering of activation energy, d. enzyme specificity, with the help of lock-and-key and induced-fit hypotheses;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.3.1",
+    "slo_description": "evaluate the effect of different factors, i.e., temperature, pH, substrate concentration, enzyme concentration on the rate of enzyme action;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.3.2",
+    "slo_description": "analyse the effect of temperature on the rate of enzyme action in human body and thermophilic bacteria;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.3.3",
+    "slo_description": "analyse the effect of pH on the activity of different enzymes, i.e., amylase, trypsin, pepsin, lipase and papain;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.1",
+    "slo_description": "define enzyme inhibition;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.2",
+    "slo_description": "differentiate between reversible and irreversible inhibitors with examples;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.3",
+    "slo_description": "analyse the effects of reversible inhibitors, i.e., competitive and non-competitive on enzyme activity;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.4",
+    "slo_description": "define end product inhibition (feedback inhibition);"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.5",
+    "slo_description": "explain the mechanism of end product inhibition;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.4.6",
+    "slo_description": "describe the significance of inhibitors in regulation of enzymatic activity, medical applications and industrial processes such as preserving food;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.5.1",
+    "slo_description": "classify enzymes based on their substrates, i.e., lipases, diastase, amylase and proteases with examples;"
+  },
+  {
+    "unit_number": 2,
+    "unit_name": "Enzymes",
+    "slo_code": "2.5.2",
+    "slo_description": "classify enzymes based on reactions they catalyse and nature of substrate, i.e., oxidoreductases, transferases, hydrolases, isomerases and ligases with examples."
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.1.1",
+    "slo_description": "state classical cell theory;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.1.2",
+    "slo_description": "describe exceptions to classical cell theory, i.e., status of virus and the first cell, which could not have arisen from a pre-existing cell;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.1.3",
+    "slo_description": "describe the process of validating cell theory with historical and modern evidence, i.e., early microscopes provide initial evidence and modern techniques like electron microscopy and molecular biology further support it;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.1.4",
+    "slo_description": "compare classical and modern cell theory;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.1.5",
+    "slo_description": "state the contributions of different scientists in the discovery of cell (Robert Hooke 1665 to August Weismann 1880);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.2.1",
+    "slo_description": "compare the resolution and magnification of light microscope and electron microscope (including transmission electron microscope and scanning microscope);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.2.2",
+    "slo_description": "evaluate the suitability of different microscopy techniques based on their magnification and resolution capabilities for specific applications (e.g., viewing live cells vs. fixed tissues);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.2.3",
+    "slo_description": "calculate magnification, image size and actual size of the specimen by using the formula: Magnification = Image size (viewed under microscope) ÷ Actual size;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.3.1",
+    "slo_description": "describe that cells are the basic unit of life with respect to properties of life, i.e., movement, respiration, homeostasis, growth, reproduction, excretion, nutrition;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.3.2",
+    "slo_description": "explain the structure, chemical composition and functions of the cellular organelles of eukaryotic cell as revealed through the electron microscope: a. cell wall, b. cell membrane with reference to Fluid Mosaic Model, c. cytoplasm, d. rough endoplasmic reticulum and smooth endoplasmic reticulum, e. ribosomes, f. mitochondria, g. Golgi apparatus, h. lysosomes, i. vacuoles, j. cytoskeleton (microfilaments, microtubules and intermediate filaments), k. cilia and flagella, l. centrioles, m. plastids and its types, n. nucleus, o. peroxisomes, p. glyoxisomes;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.3.3",
+    "slo_description": "compare the structure of animal and plant cells;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.3.4",
+    "slo_description": "assess that different organelles interact to maintain cellular functions, i.e., protein synthesis and transport;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.3.5",
+    "slo_description": "analyse the effect of malfunctioning of a specific organelle on the overall function of cell;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.4.1",
+    "slo_description": "describe the role of phospholipids, cholesterol, glycolipids, proteins and glycoproteins in cell surface membranes, with reference to stability, fluidity, permeability, transport proteins (e.g., carrier proteins and channel proteins), cell signalling (e.g., cell surface receptors) and cell recognition (e.g., cell surface antigens);"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.4.2",
+    "slo_description": "define the terms cell signalling and ligands;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.4.3",
+    "slo_description": "explain the main stages of cell signalling, i.e., reception, transduction, transmission to effector and response;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.1",
+    "slo_description": "compare mechanisms of passive transport (e.g., simple diffusion, facilitated diffusion and osmosis) and active transport;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.2",
+    "slo_description": "explain the factors influencing the rate of diffusion, i.e., concentration gradient, temperature, molecular size, medium of diffusion, surface area, distance, solvent density, permeability of the membrane, pressure and chemical nature of the molecule;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.3",
+    "slo_description": "analyse the roles of active and passive transport mechanisms in the movement of substances across cell membranes and their impact on homeostasis, nutrient uptake, waste removal and overall cell survival;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.4",
+    "slo_description": "explain the steps involved in endocytosis and exocytosis, i.e., vesicle formation, movement and membrane fusion;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.5",
+    "slo_description": "explain the types of endocytosis, i.e., phagocytosis and pinocytosis;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.5.6",
+    "slo_description": "elaborate the significance of endocytosis and exocytosis in maintaining cellular function;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.6.1",
+    "slo_description": "describe storage diseases with reference to the malfunctioning of lysosomes, i.e., Tay-Sachs disease, Gaucher’s disease, Krabbe’s disease, glycogenosis type-II disease;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.7.1",
+    "slo_description": "state the characteristic features of stem cells;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.7.2",
+    "slo_description": "explain different types of stem cells based on their potency, i.e., totipotent, pluripotent and multipotent;"
+  },
+  {
+    "unit_number": 3,
+    "unit_name": "The Cell",
+    "slo_code": "3.7.3",
+    "slo_description": "describe the advantages and disadvantages of using induced pluripotent stem cells."
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.1.1",
+    "slo_description": "describe the basis of classification of living organisms, i.e., homology, biochemistry, cytology and genetics;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.1",
+    "slo_description": "describe the hierarchical structure of biological classification including domain, kingdom, phylum/ division, class, order, family, genus and species;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.2",
+    "slo_description": "describe the principles of binomial nomenclature;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.3",
+    "slo_description": "assess the importance of standardising binomial nomenclature in scientific communication and research across different disciplines;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.4",
+    "slo_description": "define the basic terms related to phylogenetic trees: a. common ancestor, b. clade, c. monophyletic group, d. paraphyletic group, e. polyphyletic group;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.5",
+    "slo_description": "identify the key components of a phylogenetic tree, i.e., nodes, branches, clades and common ancestors;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.6",
+    "slo_description": "differentiate between monophyletic, paraphyletic and polyphyletic groups within phylogenetic trees;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.2.7",
+    "slo_description": "analyse phylogenetic trees to reveal the evolutionary relationships between organisms;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.3.1",
+    "slo_description": "compare the following classification systems of living organisms: a. two-kingdom and five-kingdom classification system of Whittaker, b. five-kingdom classification by Whittaker and five-kingdom classification system by Lynn Marguilis and Karlene Schwartz;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.4.1",
+    "slo_description": "describe the discovery of viruses;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.4.2",
+    "slo_description": "describe the structural features of viruses;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.4.3",
+    "slo_description": "describe the survival of viruses inside a host cell;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.5.1",
+    "slo_description": "classify viruses based on their structure, type of nucleic acid and host;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.5.2",
+    "slo_description": "list diseases caused by viruses in animals and plants;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.6.1",
+    "slo_description": "describe the structure of a bacteriophage and human immunodeficiency virus (HIV);"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.6.2",
+    "slo_description": "illustrate lytic and lysogenic life cycles of bacteriophage;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.6.3",
+    "slo_description": "illustrate different stages of HIV life cycle;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.6.4",
+    "slo_description": "justify the name of the virus, i.e., ‘Human Immunodeficiency Virus’ by establishing linkage with T-helper cells as the basis of immune system;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.7.1",
+    "slo_description": "describe causative agent, symptoms, treatment, preventive measures and source of transmission of the following viral diseases: a. hepatitis, b. polio, c. herpes, d. acquired immunedeficiency syndrome (AIDS), e. leaf curl disease of cotton;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.7.2",
+    "slo_description": "define antivirals and antiretroviral drugs;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.8.1",
+    "slo_description": "differentiate between prions and viroids;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.8.2",
+    "slo_description": "list diseases caused by prions and viroids;"
+  },
+  {
+    "unit_number": 4,
+    "unit_name": "Classification and Acellular Life",
+    "slo_code": "4.8.3",
+    "slo_description": "evaluate the potential risks posed by prions and viroids to public health and agriculture, considering factors such as transmissibility, environmental persistence and host susceptibility."
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.1.1",
+    "slo_description": "state the characteristic features of prokaryotes;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.1",
+    "slo_description": "state the discovery, occurrence and habitat of bacteria;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.2",
+    "slo_description": "describe the unique features of the following types of archaebacteria: a. methanogens, b. halophiles, c. thermophiles;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.3",
+    "slo_description": "describe morphological diversity (shapes) of bacteria;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.4",
+    "slo_description": "differentiate between Gram-positive and Gram-negative bacteria with reference to their colour and composition of cell wall;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.5",
+    "slo_description": "relate the structure of each component of bacterial cell with its function: a. glycocalyx, b. capsule and slime, c. cell wall, d. cell membrane, e. cytoplasmic matrix, f. mesosomes, g. chromatin, h. nucleoid, i. plasmid, j. endospore, k. ribosomes, l. flagella, m. pili;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.6",
+    "slo_description": "compare prokaryotes with eukaryotes;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.7",
+    "slo_description": "differentiate between archaebacteria and eubacteria in the following aspects: a. habitat, b. cell wall composition, c. membrane lipids, d. genetic material, e. sensitivity to antibiotics;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.2.8",
+    "slo_description": "analyse the effect of specific cellular components, i.e., cell wall and flagella, on the survival and reproduction of bacteria in various environmental conditions;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.3.1",
+    "slo_description": "differentiate between the following types of nutrition in bacteria: a. autotrophic and heterotrophic nutrition, b. symbiotic and parasitic nutrition;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.3.2",
+    "slo_description": "compare the chlorophyll present in bacteria and plants;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.4.1",
+    "slo_description": "describe obligatory aerobes, micro-aerobes, facultative and obligatory anaerobes with examples;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.5.1",
+    "slo_description": "compare chemotaxis and magnetotaxis methods of locomotion in bacteria in the following aspects: a. stimulus for locomotion, b. key locomotory structures, c. direction of movement, d. purpose;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.6.1",
+    "slo_description": "illustrate the different phases of growth in bacteria;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.6.2",
+    "slo_description": "describe endospore formation in bacteria as a mechanism of survival to withstand unfavourable conditions;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.7.1",
+    "slo_description": "describe the different modes of reproduction in bacteria: a. asexual reproduction (binary fission, budding and spore formation), b. genetic recombination (conjugation, transduction and transformation);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.8.1",
+    "slo_description": "explain the economic importance of bacteria in: a. medicine, b. agriculture, c. industry, d. symbiosis, e. research and technology;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.8.2",
+    "slo_description": "explain the role of harmful bacteria in: a. human and animal health, b. food spoilage;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.9.1",
+    "slo_description": "describe the following physical methods to disrupt bacterial structures or metabolic processes by inhibiting growth or killing bacteria: a. heat (e.g., autoclaving, pasteurisation), b. filtration, c. irradiation (e.g., use of UV light);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.9.2",
+    "slo_description": "describe the action of following chemical agents to prevent growth or kill bacteria: a. disinfectants (e.g., chlorine, alcohol), b. antiseptics (e.g., iodine, hydrogen peroxide), c. antibiotics (e.g., bactericidal and bacteriostatic);"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.9.3",
+    "slo_description": "evaluate the consequences of misuse of antibiotics, including antimicrobial resistance of antibiotics;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.9.4",
+    "slo_description": "describe the symptoms, causative agent, treatments and preventive measures of bacterial diseases in man, i.e., cholera, typhoid, tuberculosis and pneumonia;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.9.5",
+    "slo_description": "describe the symptoms, causative bacteria and preventive measures of bacterial diseases in plants, i.e., spots, blights, soft rots, wilts and galls;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.10.1",
+    "slo_description": "list general characteristics of cyanobacteria;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.10.2",
+    "slo_description": "describe the habitat, structure, nutrition and reproduction in Nostoc;"
+  },
+  {
+    "unit_number": 5,
+    "unit_name": "Kingdom Prokaryotae",
+    "slo_code": "5.10.3",
+    "slo_description": "describe the ecological role of cyanobacteria [(e.g., contribution to primary production, nutrient cycling (especially nitrogen fixation), oxygen production and symbiotic relationships)] in aquatic ecosystems."
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.1.1",
+    "slo_description": "describe the general characteristics of protists;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.2.1",
+    "slo_description": "describe the evolution of diversity among protists;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.2.2",
+    "slo_description": "justify protists as a polyphyletic group of organisms;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.3.1",
+    "slo_description": "describe the salient features of different classes of animal-like protists, i.e., flagellates/ zooflagellates, sarcodina/ rhizopoda, ciliata/ ciliophora, suctoria and sporozoa/ apicomplexan;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.3.2",
+    "slo_description": "describe the importance of animal-like protist with reference to their ecological roles, i.e., in nutrient cycling, predation on bacteria and other protists and as food sources for larger organisms;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.3.3",
+    "slo_description": "describe the common pathogenic animal-like protists (e.g., entamoeba, plasmodium, trypanosoma and giardia) and the diseases caused by them (e.g., amoebic dysentery, malaria, African sleeping sickness and giardiasis);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.4.1",
+    "slo_description": "compare the salient features of plant-like protists, i.e., euglenoids, dinoflagellates, diatoms, brown, red and green algae with examples;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.4.2",
+    "slo_description": "describe the importance of plant-like protists in food webs as primary producers and impact of algal blooms on aquatic ecosystem and in food industries such as (e.g., algal products, biofuel production);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.5.1",
+    "slo_description": "describe the salient features of fungi-like protists with examples;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.5.2",
+    "slo_description": "describe the life cycle of slime molds (myxomycota) and water molds (oomycota);"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.5.3",
+    "slo_description": "describe the contribution of fungi-like protists in the decomposition of organic material and nutrient cycling in ecosystems;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.5.4",
+    "slo_description": "justify the classification of animal-like protists, plant-like protists and fungi-like protists by comparing them with animals, plants and fungi respectively;"
+  },
+  {
+    "unit_number": 6,
+    "unit_name": "Kingdom Protista (Protoctista)",
+    "slo_code": "6.5.5",
+    "slo_description": "describe plant diseases caused by fungi-like protists, i.e., potato blight (caused by Phytophthora infestans) and their impact on agriculture and food security."
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.1",
+    "slo_description": "compare the cellular features of fungi, animals and plants;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.2",
+    "slo_description": "describe the basic structures of fungi, i.e., hyphae, mycelium, spores and fruiting bodies;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.3",
+    "slo_description": "describe the structure of hyphae, i.e., septate and coenocytic hyphae along with their role in nutrient absorption and growth;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.4",
+    "slo_description": "identify the unique components of fungal cell walls, i.e., chitin and glucans along with their role in providing structural support and protection;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.5",
+    "slo_description": "explain mutualistic relationships in fungi, i.e., lichens and mycorrhizae (ectomycorrhiza and endomycorrhiza);"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.6",
+    "slo_description": "describe different methods of asexual reproduction in fungi, i.e., spores, conidia, fragmentation and budding;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.1.7",
+    "slo_description": "describe different steps of sexual reproduction in fungi, i.e., plasmogamy, karyogamy, meiosis and spore formation;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.1",
+    "slo_description": "classify kingdom fungi on the basis of their sexual reproductive structures (zygomycota, ascomycota, basidiomycota and deuteromycota);"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.2",
+    "slo_description": "describe the life cycle of Rhizopus, focusing on the formation of zygospores during sexual reproduction and sporangia during asexual reproduction;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.3",
+    "slo_description": "describe the life cycle of a typical ascomycete, emphasising the formation of ascospores within asci during sexual reproduction and conidia during asexual reproduction;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.4",
+    "slo_description": "describe the life cycle of a basidiomycete, highlighting the formation of basidiospores on basidia during sexual reproduction;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.5",
+    "slo_description": "define parasexuality in deuteromycetes;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.6",
+    "slo_description": "describe the main stages of parasexual life cycle of deuteromycetes, i.e., plasmogamy, karyogamy and mitotic recombination;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.2.7",
+    "slo_description": "describe that genetic recombination occurs without meiosis during parasexual life cycle;"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.3.1",
+    "slo_description": "describe specific structural adaptations that enable fungi to thrive in diverse environments such as in: a. arid deserts: (e.g., thick cell walls, spore formation, fast-spreading hyphae, lack of flagellated cells, thick-walled zygote), b. extreme temperatures: (e.g., production of cryoprotective compounds such as glycerol and trehalose to protect from freezing damage, heat-shock proteins, thermophilic enzymes and specialised pigment melanin);"
+  },
+  {
+    "unit_number": 7,
+    "unit_name": "Kingdom Fungi",
+    "slo_code": "7.4.1",
+    "slo_description": "explain ecological and commercial importance of fungi (e.g., economic gains and losses)."
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.1.1",
+    "slo_description": "state general characteristics of plants;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.1.2",
+    "slo_description": "classify kingdom plantae;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.2.1",
+    "slo_description": "describe the salient features of bryophytes (non-vascular plants) along with their sub-divisions, i.e., musci, hepaticae and anthocerotae;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.2.2",
+    "slo_description": "illustrate the life cycle of moss (polytrichum);"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.2.3",
+    "slo_description": "describe the significance of alternation of generation in bryophytes;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.2.4",
+    "slo_description": "explain the adaptive characteristics of bryophytes in the land habitat;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.1",
+    "slo_description": "state characteristic features of tracheophytes;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.2",
+    "slo_description": "compare the characteristic features of major groups of tracheophyta, i.e.: a. psilopsida, b. lycopsida, c. sphenopsida, d. pteropsida;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.3",
+    "slo_description": "explain evolution of single-veined (microphyllus) and multi-veined (megaphyllus) leaf;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.4",
+    "slo_description": "differentiate between homospory and heterospory;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.5",
+    "slo_description": "explain the evolution of seed;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.6",
+    "slo_description": "illustrate the life cycle of ferns;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.3.7",
+    "slo_description": "describe general characteristics of gymnosperms and angiosperms with examples;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.4.1",
+    "slo_description": "describe the development of male and female gametophytes in angiosperms and gymnosperms;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.4.2",
+    "slo_description": "illustrate the life cycles of gymnosperm and angiosperm plants;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.4.3",
+    "slo_description": "compare the features of dicotyledonous and monocotyledonous plants;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.4.4",
+    "slo_description": "analyse specific adaptations in vascular plants that make them successful land plants, i.e., root systems, lignified cell walls, cuticle layer, xylem, phloem and seed production;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.5.1",
+    "slo_description": "explain the inflorescence**, floral characteristics and economic importance of the following angiospermic families: (Note: **Only Racemose and cymose inflorescence, further description of sub types is not required.) a. Brassicacaeae, b. Solanaceae, c. Poaceae;"
+  },
+  {
+    "unit_number": 8,
+    "unit_name": "Kingdom Plantae",
+    "slo_code": "8.5.2",
+    "slo_description": "derive the floral formulae and floral diagrams of the flowers of angiospermic families (given in SLO 8.5.1)."
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.1.1",
+    "slo_description": "describe the general characteristics of animals;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.2.1",
+    "slo_description": "explain the body plan of various phyla of kingdom animalia based on the following aspects: a. type of symmetry (radial and bilateral symmetry), b. tissue organisation (diploblastic and triploblastic), c. body cavities (acoelomates, pseudocoelomates and coelomates), d. pattern of development (protostomes and deuterostomes);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.1",
+    "slo_description": "explain the general characteristics and economic importance of poriferans;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.2",
+    "slo_description": "explain coelenterates with reference to their: a. general characteristics, b. origin of diploblastic organisation, c. radial symmetry, d. polymorphism and alternation of generation, e. formation of coral reefs, f. economic importance;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.3",
+    "slo_description": "explain the general characteristics, parasitic adaptations and economic importance of platyhelminthes;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.4",
+    "slo_description": "explain the general characteristics, parasitic adaptations and economic importance of nematodes;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.5",
+    "slo_description": "explain general characteristics of annelids with reference to their: a. general characteristics, b. segmentation and its advantages, c. coelom and its advantages, d. economic importance;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.6",
+    "slo_description": "explain the general characteristics of arthropods and insects;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.7",
+    "slo_description": "describe the types of metamorphosis in insects with examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.8",
+    "slo_description": "explain the key adaptations in insects that enable them to survive in diverse habitats;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.9",
+    "slo_description": "explain the economic importance (beneficial and harmful) of insects;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.10",
+    "slo_description": "explain the general characteristics and economic importance of molluscs;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.11",
+    "slo_description": "explain the general characteristics of spiny skinned animals (echinoderms) and their affinities;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.3.12",
+    "slo_description": "compare the characteristics of different invertebrate phyla;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.4.1",
+    "slo_description": "describe the fundamental characteristics of chordates;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.4.2",
+    "slo_description": "classify chordates with examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.4.3",
+    "slo_description": "differentiate between: a. acraniata and craniata, b. urochordata and cephalochordata;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.1",
+    "slo_description": "describe the general characteristics of super-class pisces;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.2",
+    "slo_description": "differentiate among cyclostomes, chondrichthyes (cartilaginous) and osteichthyes (bony fishes) with examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.3",
+    "slo_description": "describe aquatic adaptations of super-class pisces;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.4",
+    "slo_description": "list some familiar edible fish in Pakistan;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.5",
+    "slo_description": "describe the general characteristics of amphibians with examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.6",
+    "slo_description": "elaborate that amphibians are unsuccessful land vertebrates;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.7",
+    "slo_description": "explain general characteristics of reptiles;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.8",
+    "slo_description": "elaborate reptiles as successful land vertebrates;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.9",
+    "slo_description": "describe general characteristics of birds;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.10",
+    "slo_description": "explain the adaptations of birds for aerial mode of life (flight adaptations);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.11",
+    "slo_description": "differentiate between running and flying birds;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.12",
+    "slo_description": "describe general characteristics and classification of mammals (e.g., prototheria, metatheria and eutheria);"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.13",
+    "slo_description": "compare prototheria, metatheria and eutheria based on their reproductive strategies, anatomical features, geographic distribution and examples;"
+  },
+  {
+    "unit_number": 9,
+    "unit_name": "Kingdom Animalia",
+    "slo_code": "9.5.14",
+    "slo_description": "compare the characteristics of various classes of vertebrates, i.e., fish, amphibians, reptiles, birds and mammals."
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.1.1",
+    "slo_description": "define bioenergetics;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.1.2",
+    "slo_description": "describe the structure of ATP and its mechanism of storing energy in high-energy phosphate bonds;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.1",
+    "slo_description": "define photosynthesis with word and chemical equation;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.2",
+    "slo_description": "describe the significance of photosynthesis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.3",
+    "slo_description": "illustrate the internal structure of thylakoid membrane to show the arrangement of photosynthetic pigments in the form of photosystems, electron transport chain and ATP-synthase complex;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.4",
+    "slo_description": "explain the role of chlorophyll and other photosynthetic pigments, light, carbon dioxide and water in photosynthesis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.5",
+    "slo_description": "illustrate the absorption spectrum and action spectrum of photosynthetic pigments (e.g., chlorophyll a, b and carotenoids);"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.6",
+    "slo_description": "define the terms: a. photolysis, b. photophosphorylation;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.7",
+    "slo_description": "illustrate the main events of light dependent reactions (energy conversion, formation of ATP and NADPH) through Z-scheme;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.8",
+    "slo_description": "compare cyclic and non-cyclic photophosphorylation in light dependent reactions;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.9",
+    "slo_description": "illustrate the different phases of Calvin cycle/ light independent reactions/ dark reactions, i.e., carbon fixation, reduction and regeneration;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.10",
+    "slo_description": "summarise the products formed at each step of light dependent and light independent reactions by detailing the specific molecules produced and their quantities;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.11",
+    "slo_description": "explain the process and importance of photorespiration;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.12",
+    "slo_description": "describe the effect of temperature on the oxidative activity of RuBP carboxylase;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.2.13",
+    "slo_description": "compare C3, C4 (Hatch-Stack pathway) and CAM plants;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.1",
+    "slo_description": "define the following terms: a. cellular respiration, b. substrate level phosphorylation, c. oxidative phosphorylation and chemiosmosis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.2",
+    "slo_description": "differentiate between alcoholic and lactic acid fermentation;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.3",
+    "slo_description": "relate the structure of the mitochondrion, [including the inner mitochondrial membrane (cristae, ATP synthase and electron transport chain complexes), intermembrane space, matrix and outer membrane] to their roles in ATP production during the electron transport chain and chemiosmosis;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.4",
+    "slo_description": "analyse the steps involved in the mechanism of cellular respiration: a. glycolysis, b. pyruvic acid oxidation/ link reaction (formation of acetyl CoA), c. Krebs cycle (Citric acid cycle), d. respiratory chain (oxidative phosphorylation);"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.5",
+    "slo_description": "explain the substrate-level phosphorylation during which exergonic reactions coupled with the synthesis of ATP, i.e., glycolysis and Krebs cycle;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.6",
+    "slo_description": "relate chemiosmosis with electron transport chain and oxidative phosphorylation;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.7",
+    "slo_description": "summarise the products formed at each step of cellular respiration, i.e., glycolysis, the link reaction, the Krebs cycle and oxidative phosphorylation by detailing the specific molecules produced and their quantities;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.8",
+    "slo_description": "describe the formation of acetyl CoA from fats through β oxidation;"
+  },
+  {
+    "unit_number": 10,
+    "unit_name": "Bioenergetics",
+    "slo_code": "10.3.9",
+    "slo_description": "compare the cellular respiration of fats and glucose."
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.1.1",
+    "slo_description": "define nutrition;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.1.2",
+    "slo_description": "list the macro and micronutrients of plants;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.1.3",
+    "slo_description": "describe the role and deficiency symptoms of: a. nitrogen, b. phosphorus, c. potassium, d. magnesium;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.1.4",
+    "slo_description": "assess leaf colour and growth patterns of various plants to diagnose specific nutrient deficiencies;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.1.5",
+    "slo_description": "explain different modes of heterotrophic nutrition in plants, i.e., saprophytic, parasitic, symbiotic and insectivorous;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.2.1",
+    "slo_description": "relate the structure of each organ of human digestive system with its function: a. gastrointestinal tract (GIT): i. oral cavity, ii. pharynx, iii. oesophagus, iv. stomach, v. small intestine, vi. large intestine, vii. rectum and anus, b. accessory digestive organs: i. tongue, ii. salivary glands (composition of saliva), iii. liver (composition of bile), iv. gall bladder, v. pancreas (composition of pancreatic juice);"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.1",
+    "slo_description": "describe the structure and function of different types of human teeth, i.e., incisors, canines, premolars and molars;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.2",
+    "slo_description": "analyse the human dental formula (2-1-2-3) for both primary and permanent dentition;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.3",
+    "slo_description": "relate each structural component of a human tooth, i.e., crown, root, enamel, dentin, pulp cavity, cementum, periodontal ligament and gingiva with its function in processes like chewing, protection and sensory response;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.4",
+    "slo_description": "describe factors that contribute to dental health issues, i.e., poor oral hygiene, dietary habits, smoking or tobacco use, lack of regular dental care and genetic predisposition;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.5",
+    "slo_description": "describe the characteristics and preventive measures of common dental diseases, i.e., dental caries, gingivitis, periodontitis, halitosis (bad breath), tooth sensitivity;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.3.6",
+    "slo_description": "evaluate dietary choices that affects the human dentition and overall oral health;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.4.1",
+    "slo_description": "describe three stages of swallowing: the oral (voluntary), pharyngeal (involuntary) and oesophageal (involuntary) phases;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.4.2",
+    "slo_description": "describe the coordination of circular and longitudinal muscles in peristalsis;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.5.1",
+    "slo_description": "explain the processes of mechanical and chemical digestion of carbohydrates, proteins and lipids in different parts of human digestive system;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.5.2",
+    "slo_description": "describe the role of gastrin, secretin and cholecystokinin (CCK) hormones in stimulating secretion of digestive enzymes and production of gastric acid;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.5.3",
+    "slo_description": "analyse the following: a. impact of gastric glands malfunction on acid and enzyme secretion, b. symptoms of acid reflux in relation to the malfunction of lower oesophageal sphincter/ cardiac sphincter, c. role of the pyloric sphincter in regulating food passage, d. consequences of damage to the mucosal lining in terms of protection against acidic content;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.1",
+    "slo_description": "compare the mechanisms of absorption of nutrients, i.e., amino acids, monosaccharides and fatty acids by small intestine;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.2",
+    "slo_description": "explain the role of the lymphatic system in lipid absorption;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.3",
+    "slo_description": "evaluate the consequences of structural damage to the small intestine on nutrient absorption, i.e., loss of any structural component of villi;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.4",
+    "slo_description": "identify the regions of the large intestine, i.e., caecum, appendix, ascending colon, transverse colon, descending colon, sigmoid colon, rectum and anus;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.5",
+    "slo_description": "describe the structural features of the large intestine, including its thick muscular walls that facilitate movement of waste and the presence of goblet cells that secrete mucus to aid in lubrication;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.6.6",
+    "slo_description": "assess the role of the large intestine in the absorption of water and electrolytes, formation and storage of faeces and role of gut microbiota in synthesising essential vitamins like vitamin K and certain B vitamins;"
+  },
+  {
+    "unit_number": 11,
+    "unit_name": "Nutrition",
+    "slo_code": "11.7.1",
+    "slo_description": "describe causes, symptoms, treatment and preventive measures of gastrointestinal disorders, i.e., diarrhoea, dysentery, constipation, piles, dyspepsia, peptic ulcer, food poisoning, anorexia and bulimia nervosa."
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.1.1",
+    "slo_description": "describe gaseous exchange in plants through stomata, lenticels and the leaf surface;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.1",
+    "slo_description": "relate the structure of each respiratory organ with its function: a. upper respiratory tract: i. nose (nasal cavity), ii. pharynx, iii. larynx, b. lower respiratory tract: i. trachea, ii. bronchi and bronchioles, iii. chest cavity, ribs, external and internal intercostal muscles, diaphragm, iii. lungs, iv. pleurae;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.2",
+    "slo_description": "explain structural adaptations in alveoli that collectively optimise the efficiency of gaseous exchange, i.e., large surface area, single layer of epithelial cells, rich capillary network, thin layer of moisture, surfactant and presence of macrophages;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.3",
+    "slo_description": "explain the mechanism of breathing, i.e., inspiration and expiration;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.4",
+    "slo_description": "describe the neural and physiological mechanisms involved in the involuntary control of breathing, i.e., the roles of medulla oblongata, pons and peripheral chemoreceptors (e.g., carotid bodies and aortic bodies);"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.5",
+    "slo_description": "explain the transportation of carbon dioxide and oxygen by the blood;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.6",
+    "slo_description": "relate the structures of haemoglobin and myoglobin with their function as respiratory pigments;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.7",
+    "slo_description": "analyse the effect of changes in pH, temperature and carbon dioxide concentration on haemoglobin’s oxygen binding and releasing capability through oxyhaemoglobin dissociation curves;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.2.8",
+    "slo_description": "evaluate the impact of environmental factors on the efficiency of breathing mechanisms and respiratory system, i.e., high altitude, air pollution and smoking;"
+  },
+  {
+    "unit_number": 12,
+    "unit_name": "Gaseous Exchange",
+    "slo_code": "12.3.1",
+    "slo_description": "explain causes, symptoms and preventive measures of: a. upper respiratory tract infections: i. sinusitis, ii. otitis media, b. lower respiratory tract infections: i. Chronic Obstructive Pulmonary Disease or COPD (chronic bronchitis, emphysema and asthma), ii. lung cancer."
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.1.1",
+    "slo_description": "describe the importance of transport of materials in living organisms;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.1",
+    "slo_description": "define water potential, osmotic/ solute potential and pressure potential;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.2",
+    "slo_description": "differentiate between plasmolysis and deplasmolysis;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.3",
+    "slo_description": "analyse the effects of different solute concentrations on plant and animal cells;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.4",
+    "slo_description": "calculate water potentials of plant cells;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.5",
+    "slo_description": "explain apoplast, symplast and vacuolar pathways through which water and minerals can move into the root system;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.2.6",
+    "slo_description": "relate the structure of xylem and phloem to their functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.3.1",
+    "slo_description": "explain that ascent of sap in plants is driven by TACT mechanism (Transpiration pull, Adhesion, Cohesion, Tension), root pressure, capillary action and imbibition;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.4.1",
+    "slo_description": "define transpiration;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.4.2",
+    "slo_description": "differentiate among cuticular, lenticular and stomatal transpiration;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.4.3",
+    "slo_description": "explain mechanisms involved in opening and closing of stomata: a. starch sugar hypothesis, b. influx of potassium ions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.4.4",
+    "slo_description": "assess the effect of following factors on the rate of transpiration: a. light, b. wind, c. humidity, d. temperature;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.4.5",
+    "slo_description": "explain transpiration as a necessary evil;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.5.1",
+    "slo_description": "define translocation;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.5.2",
+    "slo_description": "exemplify different parts of plants that function as sources or sinks in relation to the movement of nutrients;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.5.3",
+    "slo_description": "explain the mechanism of phloem translocation, i.e., diffusion and pressure flow hypothesis;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.1",
+    "slo_description": "explain the structure and function of human heart with reference to the: e. layers of heart wall, a. chambers, b. valves and associated blood vessels;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.2",
+    "slo_description": "explain the sequence of events in the cardiac cycle, including the contraction and relaxation of atria and ventricles;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.3",
+    "slo_description": "describe the functioning of heart valves (tricuspid, bicuspid, pulmonary and aortic valves) in maintaining unidirectional blood flow during the cardiac cycle and producing heart sounds (lub-dub);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.4",
+    "slo_description": "analyse the pressure changes in the left side of the heart during a cardiac cycle;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.5",
+    "slo_description": "define the terms: cardiac output, heart/ pulse rate and stroke volume;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.6",
+    "slo_description": "calculate cardiac output by using the formula (Cardiac Output = Heart Rate × Stroke Volume) during rest, exercise and stress;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.7",
+    "slo_description": "assess that different bodily states affect the cardiac output, i.e., resting, physical exercise or stress;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.8",
+    "slo_description": "explain the following: a. role of the sinoatrial (SA) node as the natural pacemaker, b. transmission of electrical impulses through the atrioventricular (AV) node, bundle of His and Purkinje fibres, c. sequence of electrical conduction in coordinating the contraction of atria and ventricles;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.9",
+    "slo_description": "describe the function of an artificial pacemaker in regulating heart rhythm in cases of sinoatrial (SA) node dysfunction or conduction blockages;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.10",
+    "slo_description": "analyse different components of ECG report, i.e., ECG waveform (P wave, QRS complex, T wave) and their relationship to cardiac cycles and electrical activity;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.11",
+    "slo_description": "explain the causes of blue babies with reference to atrial and ventricular septum defects and ductus arteriosus;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.12",
+    "slo_description": "explain the structure, function and composition of each blood component, i.e., plasma and blood cells;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.13",
+    "slo_description": "describe the functions of blood;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.14",
+    "slo_description": "describe the causes, symptoms, preventions and treatments of disorders of blood, i.e.: a. leukaemia, b. thalassemia, c. anaemia, d. haemophilia;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.15",
+    "slo_description": "relate the structure of artery, vein and capillary with their functions;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.16",
+    "slo_description": "describe the role of precapillary sphincters in regulating the flow of blood through capillaries;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.17",
+    "slo_description": "trace the pathway of blood through the pulmonary and systemic circulation, i.e., coronary, hepatic-portal and renal circulation;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.18",
+    "slo_description": "analyse the factors, i.e., vessel diameter and total cross-sectional area, affecting the rate of blood flow and blood pressure through arteries, arterioles, capillaries, venules and veins;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.19",
+    "slo_description": "differentiate between blood pressure and pulse pressure;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.20",
+    "slo_description": "interpret normal and abnormal pulse pressure values and their potential health implications;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.6.21",
+    "slo_description": "describe the role of baroreceptors and volume receptors in regulating the blood pressure;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.1",
+    "slo_description": "describe various aspects of cardiovascular health, i.e., atherosclerosis, arteriosclerosis, thrombus formation, embolus, coronary thrombosis, stroke, haemorrhage and hypertension;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.2",
+    "slo_description": "categorise angina pectoris, heart attack and heart failure as progressive stages in the development of cardiovascular disease;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.3",
+    "slo_description": "describe the purpose of angiography, including its role in visualising blood vessels and diagnosing conditions such as blockages or aneurysms (localised, abnormal dilation or bulging of a blood vessel due to a weakened vessel wall);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.4",
+    "slo_description": "describe the basic procedure of angiography, including the use of contrast dye and imaging techniques to obtain detailed pictures of blood vessels;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.5",
+    "slo_description": "describe the main principles of angioplasty and open-heart surgery (coronary bypass);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.6",
+    "slo_description": "describe the causes of hypertension and hypotension;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.7.7",
+    "slo_description": "design a lifestyle modification plan that includes dietary changes, physical activity, stress management and smoking cessation strategies tailored to individuals at risk of or suffering from hypertension or cardiovascular diseases;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.8.1",
+    "slo_description": "explain the lymphatic system with respect to: a. formation of lymph, b. lymph vessels, c. lymph trunk, d. lymph nodes, e. lymphoid organs/ masses/ tissues (e.g., bone marrow, thymus, adenoids, tonsils, spleen, Peyer’s patches and appendix);"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.8.2",
+    "slo_description": "compare intercellular fluid (tissue fluid) and lymph;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.8.3",
+    "slo_description": "explain the functions of lymphatic system;"
+  },
+  {
+    "unit_number": 13,
+    "unit_name": "Transport",
+    "slo_code": "13.8.4",
+    "slo_description": "assess that malfunctioning of lymphatic system leads to oedema."
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.1.1",
+    "slo_description": "define immunity;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.1.2",
+    "slo_description": "classify immune system as innate [first (non-specific) and second line of defense)] and adaptive [(specific) antibody-mediated and cell-mediated as third line of defense)] immune systems;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.1.3",
+    "slo_description": "differentiate between: a. antigen and antibodies, b. self-antigens and non-self-antigens;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.1",
+    "slo_description": "explain the role of physical barriers (e.g., skin, ciliated epithelium, nasal hairs and mucous membrane) and chemical barriers (e.g., stomach acid, tears, mucus, saliva) in protecting the body from infection as the first line of defense;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.2",
+    "slo_description": "describe the structure and mode of action of phagocytes, i.e., neutrophils, macrophages, natural killer cells and antigen-presenting cells;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.3",
+    "slo_description": "identify the roles of cytokines, opsonin, phagosomes and lysosomes in immune response;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.4",
+    "slo_description": "explain the non-specific responses of the body to infection, including inflammation, lysozyme action, interferon and phagocytosis;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.5",
+    "slo_description": "compare the bacterial-killing function of complement system proteins and the virus-inhibiting role of interferons;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.2.6",
+    "slo_description": "describe the release of pyrogens by microbes and their effect on the hypothalamus to boost the body’s temperature;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.3.1",
+    "slo_description": "describe the structural features of an antibody, i.e., variable and constant regions, heavy and light chains and antigen-binding sites;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.3.2",
+    "slo_description": "describe the role of B-cells in recognising antigens, producing antibodies and retaining memory for the long-term immunity;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.3.3",
+    "slo_description": "explain the process of clonal selection and expansion of B-cells in response to an antigen;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.3.4",
+    "slo_description": "describe that antibodies neutralise pathogens, opsonise them for phagocytosis and activate the complement system;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.1",
+    "slo_description": "describe the role of T-cells in recognising and responding to infected or abnormal cells;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.2",
+    "slo_description": "identify the different types of T-cells (helper T-cells, cytotoxic or killer T-cells and regulatory or suppressor T-cells) and their specific functions in the immune response;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.3",
+    "slo_description": "describe that cytotoxic T-cells destroy infected or cancerous cells by releasing perforins and granzymes;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.4",
+    "slo_description": "explain the process of T-cell activation, including the roles of antigen-presenting cells (APCs) and major histocompatibility complex (MHC) molecules;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.5",
+    "slo_description": "explain the role of helper T-cells in supporting the activation and function of other immune cells, including B-cells and macrophages;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.4.6",
+    "slo_description": "state the role of T-cells and B-cells in transplant rejections;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.5.1",
+    "slo_description": "describe the primary immune response, including the lag phase, production of antibodies and gradual increase in antibody concentration;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.5.2",
+    "slo_description": "explain the secondary immune response, highlighting the faster and more robust production of antibodies, due to the presence of memory B cells;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.5.3",
+    "slo_description": "illustrate the differences between primary and secondary immune responses in terms of antibody concentration and response time;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.6.1",
+    "slo_description": "differentiate between active (natural and artificial) and passive (natural and artificial) immunity;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.6.2",
+    "slo_description": "identify immunisation strategies for active immunity (e.g., first exposure to a pathogen, vaccination) and passive immunity (e.g., administration of antibodies through antiserum or immunoglobulin injections and the natural transfer of antibodies from mother to infant through breastfeeding or placental transfer);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.6.3",
+    "slo_description": "evaluate real-life scenarios to decide whether a patient should receive active or passive immunity or both immunities, i.e., exposure to rabies, snakebite, tetanus wound, hepatitis B virus, newborn protection, measles in an unvaccinated individual and immune deficiency disorder);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.6.4",
+    "slo_description": "describe the role of histamines in producing allergy symptoms in humans;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.7.1",
+    "slo_description": "define autoimmune diseases;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.7.2",
+    "slo_description": "exemplify autoimmune diseases, i.e., rheumatoid arthritis, lupus, multiple sclerosis and type-1 diabetes;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.8.1",
+    "slo_description": "define monoclonal antibodies;"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.8.2",
+    "slo_description": "describe the steps of production of monoclonal antibodies through hybridoma method, i.e., immunisation, cell fusion, selection and cloning, production and purification);"
+  },
+  {
+    "unit_number": 14,
+    "unit_name": "Immune System",
+    "slo_code": "14.8.3",
+    "slo_description": "describe the applications of monoclonal antibodies in the following: a. disease treatment, i.e., cancer, autoimmune disorders and infectious diseases, b. diagnostic tests, i.e., pregnancy tests, blood tests and viral infection tests."
+  }
+]
